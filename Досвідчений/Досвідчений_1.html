@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Курс для досвідчених</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Досвідчений_1.css"> 
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo-text">Cyberlingo</a>
+                <div>
+                    <a href="team.html">Про нас</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            
+            <section class="intro-banner">
+                <h1>Вітаємо у курсі "Кіберпрофі"!</h1>
+                <p>Час систематизувати ваші знання. Цей курс допоможе поглибити розуміння кіберзагроз, впровадити професійні інструменти та розібратися у технічних аспектах захисту.</p>
+                <a href="#module-2-1" class="cta-button" id="start-course-btn">Розпочати перший модуль</a>
+            </section>
+
+            
+            <section class="syllabus-section">
+                <h2>Зміст Курсу</h2>
+                
+                <div class="module-accordion">
+                    
+                 
+                    <div class="module-item" id="module-2-1">
+                        <button class="module-header">Модуль 2.1: Бронебійний доступ</button>
+                        <div class="module-body">
+                            <ul class="module-content-list">
+                                <li class="topic">Чому повторне використання паролів — це головний ризик.</li>
+                                <li class="topic">Глибоке занурення в Менеджери Паролів (Bitwarden, 1Password).</li>
+                                <li class="topic">Еволюція 2FA: чому додатки-автентифікатори (TOTP) кращі за SMS.</li>
+                                <li class="topic">Апаратні ключі безпеки (YubiKey, FIDO2) — золотий стандарт.</li>
+                                <li class="task">Завдання: Встановити менеджер паролів. Перенести в нього 10+ паролів.</li>
+                                <li class="task">Завдання: Налаштувати 2FA через додаток-автентифікатор для 3-х акаунтів.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                   
+                    <div class="module-item">
+                        <button class="module-header">Модуль 2.2: Протидія Соціальній Інженерії</button>
+                        <div class="module-body">
+                            <ul class="module-content-list">
+                                <li class="topic">Види фішингу: Spear Phishing (цільовий), Whaling (на керівництво).</li>
+                                <li class="topic">Технічний аналіз: як читати заголовки (headers) email.</li>
+                                <li class="topic">Вішинг (Vishing) та Діпфейки: як технології підробляють голоси.</li>
+                                <li class="topic">Doxing (Деанонімізація): як вас знаходять і як протидіяти.</li>
+                                <li class="task">Завдання: Проаналізувати заголовки (headers) спам-листа та знайти IP.</li>
+                                <li class="task">Завдання: Перевірити свої email-адреси на `haveibeenpwned.com`.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    
+                    <div class="module-item">
+                        <button class="module-header">Модуль 2.3: Захист Мережі та Пристроїв</button>
+                        <div class="module-body">
+                            <ul class="module-content-list">
+                                <li class="topic">Налаштування безпеки домашнього роутера (пароль адміна, WPA3).</li>
+                                <li class="topic">Ізоляція мережі: навіщо потрібна "гостьова" Wi-Fi мережа.</li>
+                                <li class="topic">VPN: Коли він потрібен, як він працює, і як обрати надійний сервіс.</li>
+                                <li class="topic">Поглиблений аудит дозволів на мобільних пристроях.</li>
+                                <li class="task">Завдання: Зайти в адмін-панель роутера, змінити пароль адміністратора.</li>
+                                <li class="task">Завдання: Встановити VPN-клієнт та перевірити зміну свого IP.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    
+                    <div class="module-item">
+                        <button class="module-header">Модуль 2.4: Управління Приватністю</button>
+                        <div class="module-body">
+                            <ul class="module-content-list">
+                                <li class="topic">Моделі збору даних (Google, Facebook). Як працює таргетована реклама.</li>
+                                <li class="topic">Блокувальники трекерів та реклами (uBlock Origin, Pi-hole).</li>
+                                <li class="topic">"Цифрове прибирання": аудит старих акаунтів та їх видалення.</li>
+                                <li class="topic">Шифрування даних: "у спокої" (BitLocker) та "в русі" (HTTPS).</li>
+                                <li class="task">Завдання: Встановити uBlock Origin. "Погуглити" себе (ім'я, нікнейми).</li>
+                                <li class="task">Завдання: Знайти та повністю видалити один свій старий, непотрібний акаунт.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                  
+                    <div class="module-item">
+                        <button class="module-header">Модуль 2.5: Стратегія Відновлення</button>
+                        <div class="module-body">
+                            <ul class="module-content-list">
+                                <li class="topic">Золоте правило бекапу 3-2-1 (3 копії, 2 носії, 1 поза офісом).</li>
+                                <li class="topic">Ransomware (віруси-шифрувальники): чому бекап — єдиний порятунок.</li>
+                                <li class="topic">Автоматизація бекапів: File History (Windows) або Time Machine (Mac).</li>
+                                <li class="topic">Безпека фінансів: віртуальні картки, ліміти, безпечні практики.</li>
+                                <li class="task">Завдання: Налаштувати автоматичне резервне копіювання ПК на зовнішній диск.</li>
+                                <li class="task">Завдання: Створити віртуальну банківську картку для інтернет-покупок.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cyberlingo. Всі права захищено.</p>
+        </div>
+    </footer>
+    <script src="Досвідчений_1.js"></script>
+</body>
+</html>

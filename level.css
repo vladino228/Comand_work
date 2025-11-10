@@ -1,0 +1,124 @@
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #1a1a2e;
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 20px 0;
+            border-bottom: 1px solid #2a2a4e;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo-text {
+            font-size: 24px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #00bcd4;
+        }
+
+        .level-selection {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: calc(100vh - 80px); 
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .level-selection h1 {
+            font-size: 42px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 50px;
+        }
+
+        .level-options {
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap; 
+            justify-content: center;
+        }
+
+        .level-card {
+            background-color: #1a1a2e;
+            border: 2px solid #2a2a4e;
+            border-radius: 20px;
+            padding: 40px 30px;
+            width: 350px; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+            text-decoration: none;
+            color: inherit; 
+        }
+
+        .level-card:hover {
+            transform: translateY(-15px);
+            border-color: #00bcd4;
+            box-shadow: 0 15px 30px rgba(0, 188, 212, 0.4);
+        }
+
+        .level-card .icon {
+            font-size: 80px;
+            margin-bottom: 25px;
+            line-height: 1; 
+        }i
+
+        .level-card h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #00bcd4;
+            margin-bottom: 15px;
+        }
+
+        .level-card p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #c0c0c0;
+            text-align: center;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .level-selection h1 {
+                font-size: 32px;
+            }
+
+            .level-options {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .level-card {
+                width: 80%; 
+                max-width: 400px;
+            }
+        }
