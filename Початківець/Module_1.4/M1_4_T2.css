@@ -1,0 +1,144 @@
+/* === БАЗОВІ СТИЛІ === */
+* { box-sizing: border-box; }
+body {
+    margin: 0; padding: 0; font-family: 'Montserrat', sans-serif;
+    background-color: #1a1a2e; color: #e0e0e0;
+}
+a { text-decoration: none; color: inherit; }
+
+/* === ШАПКА === */
+.fixed-header {
+    position: fixed; top: 0; left: 0; width: 100%; height: 80px;
+    background-color: #1a1a2e; border-bottom: 1px solid #2a2a4e;
+    z-index: 1000; display: flex; align-items: center;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+}
+.header-container {
+    width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 30px;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.logo-text { font-size: 24px; font-weight: 700; color: #ffffff; }
+.header-right { display: flex; align-items: center; gap: 30px; }
+.top-nav { display: flex; gap: 20px; }
+.top-nav a { font-weight: 600; color: #e0e0e0; transition: color 0.3s; }
+.top-nav a:hover { color: #00bcd4; }
+.profile-btn-header {
+    background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 30px;
+    font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.2);
+    display: flex; align-items: center; gap: 8px; color: #fff; transition: 0.3s;
+}
+.profile-btn-header:hover { background: #00bcd4; color: #1a1a2e; border-color: #00bcd4; }
+
+/* === SIDEBAR === */
+.layout-wrapper { margin-top: 80px; display: flex; min-height: calc(100vh - 80px); }
+.sidebar {
+    width: 320px; position: fixed; top: 80px; left: 0; bottom: 0;
+    background-color: #151525; border-right: 1px solid #2a2a4e;
+    overflow-y: auto; padding: 30px 20px; z-index: 10;
+}
+.module-title { color: #666; font-size: 12px; font-weight: bold; margin-bottom: 15px; letter-spacing: 1px; }
+.topic-nav { display: flex; flex-direction: column; gap: 15px; }
+.nav-item {
+    display: flex; justify-content: space-between; align-items: center; padding: 15px;
+    background: rgba(255, 255, 255, 0.03); border-radius: 12px; border: 1px solid transparent;
+    transition: 0.3s; cursor: pointer;
+}
+.nav-item:hover { background: rgba(255, 255, 255, 0.07); transform: translateX(5px); }
+.nav-item.active {
+    background: rgba(0, 188, 212, 0.1); border-color: #00bcd4;
+    box-shadow: 0 0 15px rgba(0, 188, 212, 0.2);
+}
+.nav-text { font-size: 14px; font-weight: 600; padding-right: 10px; }
+.topic-num { color: #00bcd4; margin-right: 5px; }
+.progress-circle {
+    width: 45px; height: 45px; min-width: 45px; flex-shrink: 0;
+    border-radius: 50%; background-color: #2a2a4e;
+    display: flex; justify-content: center; align-items: center; font-size: 11px;
+    font-weight: 700; color: #00bcd4;
+}
+.active-circle { background-color: #00bcd4; color: #1a1a2e; box-shadow: 0 0 10px #00bcd4; }
+.locked { opacity: 0.5; pointer-events: none; }
+
+/* === MAIN CONTENT === */
+.main-content {
+    margin-left: 320px; flex: 1; padding: 40px 80px;
+    background-image: radial-gradient(circle at 90% 10%, rgba(0, 188, 212, 0.03), transparent 30%);
+    min-height: 100vh;
+}
+.content-container { max-width: 900px; margin: 0 auto; }
+.topic-badge { color: #00bcd4; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; font-size: 14px; }
+h1 { font-size: 36px; margin: 10px 0 30px; color: #fff; }
+h2 { color: #fff; font-size: 24px; margin-top: 50px; margin-bottom: 20px; }
+.intro-text { font-size: 18px; line-height: 1.6; margin-bottom: 40px; color: #c0c4d0; }
+
+/* === SOCIAL CARDS === */
+.social-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 40px; }
+.social-card { background: #1e1e2e; border-radius: 15px; overflow: hidden; border: 1px solid #2a2a4e; }
+.card-header { padding: 15px; font-weight: bold; font-size: 18px; display: flex; align-items: center; gap: 10px; color: #fff; }
+.fb-card .card-header { background: #1877f2; }
+.insta-card .card-header { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+.card-body { padding: 20px; }
+.card-body p { font-size: 14px; color: #bbb; margin-top: 0; }
+
+/* FB UI */
+.ui-simulation { background: #111; border-radius: 10px; padding: 10px; border: 1px solid #333; }
+.privacy-option { display: flex; align-items: center; gap: 15px; padding: 12px; border-radius: 8px; margin-bottom: 5px; cursor: pointer; }
+.privacy-option:hover { background: #222; }
+.opt-icon { width: 20px; text-align: center; font-size: 18px; color: #888; }
+.privacy-option div { display: flex; flex-direction: column; }
+.privacy-option strong { font-size: 14px; color: #fff; }
+.privacy-option span { font-size: 11px; color: #666; }
+.danger-opt .opt-icon { color: #ef4444; }
+.safe-opt { background: rgba(0, 188, 212, 0.1); border: 1px solid #00bcd4; }
+.safe-opt .opt-icon { color: #00bcd4; }
+.check-icon { margin-left: auto; color: #00bcd4 !important; }
+
+/* INSTA UI */
+.insta-switch-container { background: #111; padding: 15px; border-radius: 10px; border: 1px solid #333; }
+.switch-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px; color: #fff; font-weight: 600; font-size: 14px; }
+.switch-desc { font-size: 11px; color: #666; margin-bottom: 15px; line-height: 1.3; }
+.switch-desc.good { color: #00bcd4; }
+.fake-toggle { width: 40px; height: 22px; border-radius: 20px; position: relative; }
+.fake-toggle::after { content: ''; position: absolute; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: 0.3s; }
+.fake-toggle.off { background: #555; }
+.fake-toggle.off::after { left: 3px; }
+.fake-toggle.on { background: #00bcd4; }
+.fake-toggle.on::after { left: 21px; }
+
+.action-box { margin-top: 20px; padding: 10px; background: rgba(255,255,255,0.05); border-radius: 8px; font-size: 13px; color: #ddd; }
+.action-box em { color: #fff; font-style: normal; text-decoration: underline; }
+
+/* === CHECKLIST === */
+.checklist-container { background: #1e1e2e; border-radius: 15px; border: 1px solid #2a2a4e; overflow: hidden; }
+.checklist-item { display: flex; justify-content: space-between; align-items: center; padding: 20px; border-bottom: 1px solid #2a2a4e; }
+.checklist-item:last-child { border-bottom: none; }
+.item-name { display: flex; align-items: center; gap: 15px; color: #fff; font-weight: 600; }
+.item-name i { color: #888; font-size: 18px; width: 25px; }
+.item-action { background: rgba(0, 188, 212, 0.1); color: #00bcd4; padding: 5px 15px; border-radius: 20px; font-size: 13px; border: 1px solid #00bcd4; }
+
+/* === TAG SCENARIO === */
+.tag-scenario { display: flex; gap: 20px; background: #1e1e2e; padding: 25px; border-radius: 15px; border: 1px solid #2a2a4e; align-items: flex-start; }
+.scenario-icon { font-size: 40px; color: #ffbd2e; background: rgba(255, 189, 46, 0.1); width: 70px; height: 70px; border-radius: 50%; display: flex; justify-content: center; align-items: center; flex-shrink: 0; }
+.scenario-text p { margin-top: 0; line-height: 1.6; color: #ccc; }
+.solution-box { background: rgba(34, 197, 94, 0.1); border-left: 4px solid #22c55e; padding: 15px; border-radius: 5px; color: #e0e0e0; font-size: 14px; line-height: 1.5; }
+.solution-box strong { color: #22c55e; }
+
+/* === GOLDEN RULE === */
+.golden-rule-box { background: linear-gradient(135deg, rgba(0, 188, 212, 0.1), rgba(0, 188, 212, 0.05)); border: 1px solid #00bcd4; padding: 30px; border-radius: 20px; margin: 50px 0; text-align: center; }
+.golden-rule-box h3 { color: #00bcd4; margin-top: 0; }
+.golden-rule-box p { color: #fff; line-height: 1.6; margin: 0; }
+
+.divider { border: 0; border-top: 1px solid #2a2a4e; margin: 50px 0; }
+.fade-in { animation: fadeIn 0.8s ease-out forwards; opacity: 0; transform: translateY(20px); }
+@keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
+
+/* Mobile */
+@media (max-width: 900px) {
+    .fixed-header { height: auto; flex-direction: column; padding: 10px 0; }
+    .header-container { flex-direction: column; gap: 10px; }
+    .layout-wrapper { margin-top: 120px; flex-direction: column; }
+    .sidebar { position: relative; width: 100%; top: 0; height: auto; border-right: none; }
+    .main-content { margin-left: 0; padding: 20px; }
+    .social-grid { grid-template-columns: 1fr; }
+    .tag-scenario { flex-direction: column; align-items: center; text-align: center; }
+}

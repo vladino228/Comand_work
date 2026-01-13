@@ -1,4 +1,3 @@
- 
             const accordionItems = document.querySelectorAll('.module-item');
 
             accordionItems.forEach(item => {

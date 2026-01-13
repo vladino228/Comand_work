@@ -1,0 +1,164 @@
+/* === БАЗОВІ СТИЛІ === */
+* { box-sizing: border-box; }
+body {
+    margin: 0; padding: 0; font-family: 'Montserrat', sans-serif;
+    background-color: #1a1a2e; color: #e0e0e0;
+}
+a { text-decoration: none; color: inherit; }
+
+/* === ШАПКА === */
+.fixed-header {
+    position: fixed; top: 0; left: 0; width: 100%; height: 80px;
+    background-color: #1a1a2e; border-bottom: 1px solid #2a2a4e;
+    z-index: 1000; display: flex; align-items: center;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+}
+.header-container {
+    width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 30px;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.logo-text { font-size: 24px; font-weight: 700; color: #ffffff; }
+.header-right { display: flex; align-items: center; gap: 30px; }
+.top-nav { display: flex; gap: 20px; }
+.top-nav a { font-weight: 600; color: #e0e0e0; transition: color 0.3s; }
+.top-nav a:hover { color: #00bcd4; }
+.profile-btn-header {
+    background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 30px;
+    font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.2);
+    display: flex; align-items: center; gap: 8px; color: #fff; transition: 0.3s;
+}
+.profile-btn-header:hover { background: #00bcd4; color: #1a1a2e; border-color: #00bcd4; }
+
+/* === SIDEBAR === */
+.layout-wrapper { margin-top: 80px; display: flex; min-height: calc(100vh - 80px); }
+.sidebar {
+    width: 320px; position: fixed; top: 80px; left: 0; bottom: 0;
+    background-color: #151525; border-right: 1px solid #2a2a4e;
+    overflow-y: auto; padding: 30px 20px; z-index: 10;
+}
+.module-title { color: #666; font-size: 12px; font-weight: bold; margin-bottom: 15px; letter-spacing: 1px; }
+.topic-nav { display: flex; flex-direction: column; gap: 15px; }
+.nav-item {
+    display: flex; justify-content: space-between; align-items: center; padding: 15px;
+    background: rgba(255, 255, 255, 0.03); border-radius: 12px; border: 1px solid transparent;
+    transition: 0.3s; cursor: pointer;
+}
+.nav-item:hover { background: rgba(255, 255, 255, 0.07); transform: translateX(5px); }
+.nav-item.active {
+    background: rgba(0, 188, 212, 0.1); border-color: #00bcd4;
+    box-shadow: 0 0 15px rgba(0, 188, 212, 0.2);
+}
+.nav-text { font-size: 14px; font-weight: 600; padding-right: 10px; }
+.topic-num { color: #00bcd4; margin-right: 5px; }
+.progress-circle {
+    width: 45px; height: 45px; min-width: 45px; flex-shrink: 0;
+    border-radius: 50%; background-color: #2a2a4e;
+    display: flex; justify-content: center; align-items: center; font-size: 11px;
+    font-weight: 700; color: #00bcd4;
+}
+.active-circle { background-color: #00bcd4; color: #1a1a2e; box-shadow: 0 0 10px #00bcd4; }
+.locked { opacity: 0.5; pointer-events: none; }
+
+/* === MAIN CONTENT === */
+.main-content {
+    margin-left: 320px; flex: 1; padding: 40px 80px;
+    background-image: radial-gradient(circle at 10% 10%, rgba(0, 188, 212, 0.03), transparent 30%);
+    min-height: 100vh;
+}
+.content-container { max-width: 900px; margin: 0 auto; }
+.topic-badge { color: #00bcd4; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; font-size: 14px; }
+h1 { font-size: 36px; margin: 10px 0 30px; color: #fff; }
+.intro-text { font-size: 18px; line-height: 1.6; margin-bottom: 40px; color: #c0c4d0; }
+
+/* === ACTION PLAN (STEPS) === */
+.action-plan { display: flex; flex-direction: column; gap: 30px; margin-bottom: 50px; }
+.step-box { background: #1e1e2e; padding: 25px; border-radius: 15px; border: 1px solid #2a2a4e; }
+.step-header { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+.step-num { width: 40px; height: 40px; background: #00bcd4; color: #1a1a2e; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold; font-size: 20px; }
+.step-header h3 { margin: 0; color: #fff; }
+
+.scenarios-flex { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.scenario-card { padding: 20px; border-radius: 10px; border: 1px solid transparent; }
+.scenario-card h4 { margin-top: 0; display: flex; align-items: center; gap: 10px; }
+.scenario-card ol { padding-left: 20px; margin-bottom: 0; color: #ddd; font-size: 14px; line-height: 1.5; }
+
+.access-yes { background: rgba(34, 197, 94, 0.1); border-color: #22c55e; }
+.access-yes h4 { color: #22c55e; }
+.access-no { background: rgba(239, 68, 68, 0.1); border-color: #ef4444; }
+.access-no h4 { color: #ef4444; }
+
+.mini-tip { background: rgba(0, 188, 212, 0.1); padding: 10px; border-radius: 5px; color: #00bcd4; font-size: 13px; display: inline-block; }
+
+/* === GRAND FINALE === */
+.grand-finale {
+    background: linear-gradient(135deg, #2b32b2, #1488cc);
+    padding: 40px; border-radius: 20px; text-align: center; margin-top: 50px;
+    box-shadow: 0 10px 30px rgba(0, 188, 212, 0.3); border: 2px solid #00bcd4;
+}
+.trophy-icon { font-size: 60px; margin-bottom: 10px; animation: bounce 2s infinite; }
+.grand-finale h2 { font-size: 32px; margin: 0 0 10px 0; color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+.subtitle { font-size: 18px; color: #e0f7fa; margin-bottom: 30px; }
+
+.skills-list { text-align: left; background: rgba(0,0,0,0.2); padding: 20px; border-radius: 10px; display: inline-block; margin-bottom: 30px; }
+.skills-list p { font-weight: bold; color: #fff; margin-top: 0; }
+.skills-list ul { list-style: none; padding: 0; margin: 0; }
+.skills-list li { margin-bottom: 8px; color: #e0e0e0; font-size: 14px; }
+
+/* === 3 BUTTONS NAVIGATION === */
+.bottom-nav { 
+    display: flex; 
+    justify-content: space-between; /* Розподіляє кнопки: Ліво - Центр - Право */
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+    gap: 15px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.action-btn {
+    padding: 15px 25px; 
+    border-radius: 50px; 
+    font-weight: 800; 
+    transition: 0.3s; 
+    font-size: 13px;
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    text-transform: uppercase; letter-spacing: 0.5px; flex: 1; /* Кнопки однакової ширини */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* 1. Кнопка ТЕСТ (Фіолетова) */
+.quiz-btn {
+    background: #4834d4; color: #fff; border: 1px solid #686de0;
+}
+.quiz-btn:hover { background: #686de0; transform: translateY(-3px); }
+
+/* 2. Кнопка СЕРТИФІКАТ (Золота) */
+.cert-btn {
+    background: linear-gradient(45deg, #f1c40f, #f39c12); color: #1a1a2e;
+}
+.cert-btn:hover { transform: translateY(-3px); box-shadow: 0 0 20px rgba(241, 196, 15, 0.5); }
+
+/* 3. Кнопка ЗАВЕРШИТИ (Біла) */
+.finish-btn {
+    background: #fff; color: #2b32b2;
+}
+.finish-btn:hover { transform: translateY(-3px); background: #e0f7fa; }
+
+@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.fade-in { animation: fadeIn 0.8s ease-out forwards; opacity: 0; transform: translateY(20px); }
+@keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
+
+/* Mobile */
+@media (max-width: 900px) {
+    .fixed-header { height: auto; flex-direction: column; padding: 10px 0; }
+    .header-container { flex-direction: column; gap: 10px; }
+    .layout-wrapper { margin-top: 120px; flex-direction: column; }
+    .sidebar { position: relative; width: 100%; top: 0; height: auto; border-right: none; }
+    .main-content { margin-left: 0; padding: 20px; }
+    .scenarios-flex { grid-template-columns: 1fr; }
+    
+    /* На телефоні кнопки в стовпчик */
+    .bottom-nav { flex-direction: column; gap: 15px; }
+    .action-btn { width: 100%; }
+}

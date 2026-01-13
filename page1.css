@@ -1,9 +1,21 @@
-  body {
+/* === БАЗОВІ НАЛАШТУВАННЯ === */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
             margin: 0;
             font-family: 'Montserrat', sans-serif;
             background-color: #1a1a2e;
             color: #e0e0e0;
             overflow-x: hidden;
+        }
+
+        /* --- ГОЛОВНЕ ВИПРАВЛЕННЯ: ПРИБИРАЄМО ПІДКРЕСЛЕННЯ ВСЮДИ --- */
+        a {
+            text-decoration: none; /* Прибирає лінію знизу */
+            color: inherit;       /* Колір береться від батьківського елемента */
+            transition: 0.3s;
         }
 
         .container {
@@ -12,12 +24,12 @@
             padding: 0 20px;
         }
 
-        
+        /* Цей блок header можна залишити, але fixed-header нижче його перекриє, це ок */
         header {
             padding: 20px 0;
             border-bottom: 1px solid #2a2a4e;
         }
-        
+
         nav {
             display: flex;
             justify-content: space-between;
@@ -30,9 +42,9 @@
             color: #ffffff;
         }
 
+        /* Стилі для посилань у навігації */
         nav a {
             color: #e0e0e0;
-            text-decoration: none;
             margin-left: 25px;
             font-weight: 600;
             transition: color 0.3s;
@@ -42,10 +54,9 @@
             color: #00bcd4;
         }
 
-   
         .hero {
             text-align: center;
-            padding: 60px 0;
+            padding: 40px 0 80px 0;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -85,10 +96,10 @@
             color: #1a1a2e;
             padding: 15px 35px;
             border-radius: 50px;
-            text-decoration: none;
             font-size: 18px;
             font-weight: 700;
             transition: transform 0.3s, box-shadow 0.3s;
+            /* text-decoration: none; вже є глобально, але тут не завадить */
         }
 
         .cta-button:hover {
@@ -96,7 +107,6 @@
             box-shadow: 0 10px 20px rgba(0, 188, 212, 0.3);
         }
 
-     
         .features {
             padding: 80px 0;
             background-color: #161625;
@@ -108,7 +118,7 @@
             gap: 40px;
             text-align: center;
         }
-        
+
         .feature-card {
             background-color: #1a1a2e;
             padding: 40px 20px;
@@ -127,11 +137,86 @@
             margin-bottom: 10px;
             color: #ffffff;
         }
-        
-    
+
         footer {
             text-align: center;
             padding: 40px 0;
             margin-top: 60px;
             border-top: 1px solid #2a2a4e;
+        }
+        
+        /* --- ВИПРАВЛЕННЯ ШАПКИ --- */
+        .fixed-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 80px; /* ВИПРАВЛЕНО: Було 30px, стало 80px як на уроках */
+            background-color: #1a1a2e; /* ВИПРАВЛЕНО: Суцільний колір замість прозорого, щоб не просвічувало */
+            border-bottom: 1px solid #2a2a4e;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            padding: 0; /* Прибираємо padding, бо висота фіксована */
+        }
+
+        main {
+            padding-top: 120px; /* Відступ зверху, щоб контент не ліз під шапку */
+            min-height: 100vh; 
+        }
+
+        .header-container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%; /* Щоб контент центрувався по висоті шапки */
+        }
+
+        .logo-text {
+            font-size: 24px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .top-nav a {
+            margin-left: 20px;
+            font-weight: 600;
+            color: #e0e0e0;
+            transition: color 0.3s;
+        }
+
+        .top-nav a:hover {
+            color: #00bcd4;
+        }
+
+        .profile-btn-header {
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 14px;
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #fff;
+        }
+
+        .profile-btn-header:hover {
+            background: #00bcd4;
+            color: #1a1a2e;
+            border-color: #00bcd4;
+            box-shadow: 0 0 15px rgba(0, 188, 212, 0.4);
         }

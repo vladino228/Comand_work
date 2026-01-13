@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Небезпека Wi-Fi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M1_3_T1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <div class="module-title">МОДУЛЬ 1.3: БЕЗПЕЧНИЙ ІНТЕРНЕТ</div>
+            <nav class="topic-nav">
+                
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">1.</span> Небезпека публічного Wi-Fi</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M1_3_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> "Замочок" HTTPS</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="#" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">3.</span> Чому не варто завантажувати "зламані" програми та фільми з торентів</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+                <a href="#" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Навіщо потрібен Антивірус</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 1.3 • ТЕМА 1</span>
+                <h1>Небезпека публічного Wi-Fi</h1>
+
+                <p class="intro-text">
+                    Безкоштовний Wi-Fi у кафе, парку чи аеропорту — це дуже зручно. 
+                    Але водночас це одна з найнебезпечніших мереж, до яких ви можете підключитися.
+                </p>
+
+                <div class="analogy-container">
+                    <div class="analogy-card safe">
+                        <div class="icon"><i class="fas fa-home"></i></div>
+                        <h3>Домашній Wi-Fi</h3>
+                        <p>Це ваша <strong>особиста закрита труба</strong>. Вода тече прямо у ваш дім. Ніхто інший не може просто так у неї зазирнути.</p>
+                    </div>
+                    <div class="analogy-card danger">
+                        <div class="icon"><i class="fas fa-water"></i></div>
+                        <h3>Публічний Wi-Fi</h3>
+                        <p>Це <strong>велике відкрите міське озеро</strong>, з якого п'ють усі. Ви не знаєте, хто ще сидить на березі, і що він робить.</p>
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    <h3>☠️ У чому головна небезпека?</h3>
+                    <p>
+                        Коли ви підключаєтесь до публічної мережі, ваші дані можуть передаватися "відкрито". 
+                        Хакер у цій же мережі може перехоплювати все, що ви робите. 
+                        Це називається атака <strong>"Man-in-the-Middle" ("Людина посередині")</strong>.
+                    </p>
+                </div>
+
+                <hr class="divider">
+
+                <h2>🎣 Пастка: "Злий близнюк"</h2>
+                <p>Шахраї можуть створити власну точку Wi-Fi, яка виглядає як справжня. Наприклад, у кафе "Старбакс":</p>
+
+                <div class="wifi-simulation">
+                    <div class="phone-wifi-header">Wi-Fi Налаштування</div>
+                    
+                    <div class="wifi-list">
+                        <div class="wifi-item safe-net">
+                            <div class="wifi-info">
+                                <i class="fas fa-wifi"></i>
+                                <div class="wifi-name">Starbucks_Free_WiFi</div>
+                            </div>
+                            <div class="wifi-status"><i class="fas fa-lock"></i></div>
+                        </div>
+
+                        <div class="wifi-item danger-net">
+                            <div class="wifi-info">
+                                <i class="fas fa-wifi" style="color: #ef4444;"></i>
+                                <div>
+                                    <div class="wifi-name">Starbucks_Guest</div>
+                                    <div class="wifi-sub">Відкрита мережа (Небезпечно!)</div>
+                                </div>
+                            </div>
+                            <div class="wifi-status">Open</div>
+                        </div>
+                    </div>
+                    <p class="wifi-hint">👆 Якщо ви підключитесь до "злого близнюка", хакер отримає контроль над вашими паролями та банкінгом.</p>
+                </div>
+
+                <hr class="divider">
+
+                <h2>✅ Як себе захистити у публічному Wi-Fi?</h2>
+                <p style="margin-bottom: 30px;">Найкраща порада — уникайте його. Використовуйте мобільний інтернет (3G/4G/5G). Це ваша "персональна труба".</p>
+                
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon"><i class="fas fa-ban"></i></div>
+                        <h3>1. Ніякого банкінгу</h3>
+                        <p>Категорично заборонено вводити дані карток або паролі від важливих акаунтів.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon"><i class="fas fa-check-circle"></i></div>
+                        <h3>2. Перевіряйте назву</h3>
+                        <p>Запитайте у персоналу кафе точну назву їхньої Wi-Fi мережі, щоб не потрапити на "близнюка".</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon"><i class="fas fa-lock"></i></div>
+                        <h3>3. Шукайте "Замочок"</h3>
+                        <p>HTTPS шифрує дані між вами та сайтом. Про це — у наступній темі.</p>
+                    </div>
+
+                    <div class="tip-card special">
+                        <div class="tip-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>4. Використовуйте VPN</h3>
+                        <p>Це найкращий захист. VPN створює "броньований тунель" всередині публічної мережі.</p>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>🌟 Головний висновок</h3>
+                    <p>Ставтеся до безкоштовного Wi-Fi так, ніби хтось постійно дивиться вам через плече. Ви ж не будете діставати гаманець у переповненому автобусі?</p>
+                </div>
+
+            </div>
+
+            <div class="bottom-nav">
+                <a href="M1_3_T2.html" class="next-button disabled-btn">
+                    НАСТУПНА ТЕМА ➔
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

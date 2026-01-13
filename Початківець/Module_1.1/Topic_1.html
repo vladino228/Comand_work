@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Тема 1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Topic_1.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../level.html">Курси</a> 
+                    <a href="../team.html">Про нас</a> 
+                </nav>
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        <aside class="sidebar">
+            <nav class="topic-nav">
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">1.</span> Чому ваш пароль "123456" — це проблема?</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="Topic_2.html" id="nav-topic-2" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">2.</span> Як створити надійний пароль</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+                <a href="Topic_3.html" id="nav-topic-3" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">3.</span> Двофакторна автентифікація (2FA)</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+                <a href="Topic_4.html" id="nav-topic-4" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Оновлення ПЗ та безпека</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                <span class="topic-badge">ТЕМА 1</span>
+                <h1>Чому ваш пароль "123456" — це проблема?</h1>
+                <p class="intro-text">
+                    Уявіть, що ваш акаунт (пошта, соцмережа, банк) — це <strong>дім</strong>. А пароль — це <strong>ключ</strong> від вхідних дверей. Якщо ваш ключ — це <code>"123456"</code> або <code>"qwerty"</code>, це все одно, що залишити його під килимком біля входу.
+                </p>
+                <div class="info-box">
+                    <h3>🤔 "Але хто буде зламувати саме мій акаунт?"</h3>
+                    <p>Це найпоширеніша помилка. Здебільшого, ваші паролі намагається зламати не конкретна людина, а <strong>автоматизована програма (бот)</strong>. Йому байдуже, хто ви.</p>
+                </div>
+                <h2>⚙️ Як боти зламують паролі?</h2>
+                <p>Вони використовують два основні методи:</p>
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <h3>📚 Атака по словнику</h3>
+                        <p>Бот бере величезний список популярних паролів ("password", "111111") і пробує кожен з них.</p>
+                    </div>
+                    <div class="method-card">
+                        <h3>🔨 Брутфорс (Brute Force)</h3>
+                        <p>Метод "грубої сили". Програма перебирає всі можливі комбінації символів: "aa", "ab", "ac"...</p>
+                    </div>
+                </div>
+                <h2>⏱ Наскільки це швидко?</h2>
+                <ul class="speed-list">
+                    <li class="danger"><span>123456</span> — миттєво ⚡</li>
+                    <li class="danger"><span>pass123</span> — миттєво ⚡</li>
+                    <li class="warning"><span>Yana2005</span> — кілька хвилин ⏳</li>
+                    <li class="success"><span>MyP@ssw0rd!</span> — години або дні 🛡️</li>
+                </ul>
+                <div class="warning-box">
+                    <h3>😱 Наслідки злому:</h3>
+                    <ul>
+                        <li>Крадіжка особистих фото та листувань.</li>
+                        <li>Втрата грошей (банкінг).</li>
+                        <li>Шахрайство від вашого імені серед друзів.</li>
+                    </ul>
+                </div>
+                <p><strong>Висновок:</strong> Прості паролі — це подарунок для хакерів. У наступній темі ми навчимося створювати справжні "сейфи".</p>
+            </div>
+            <div class="bottom-nav">
+                <button id="complete-btn" class="next-button">
+                    ПЕРЕЙТИ ДАЛІ <span class="arrow">→</span>
+                </button>
+            </div>
+        </main>
+    </div>
+    <script src="Topic_1.js"></script>
+    <script src="sidebar.js"></script>
+</body>
+</html>

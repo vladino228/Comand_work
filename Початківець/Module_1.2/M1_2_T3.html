@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - СМС Шахрайство</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M1_2_T3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <nav class="topic-nav">
+                
+                <a href="M1_2_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Що таке фішинг?</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="M1_2_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Анатомія листа</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">3.</span> СМС-пастки ("Смішинг")</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M1_2_T4.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">4.</span> Тест: Впіймай хакера</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 1.2 • ТЕМА 3</span>
+                <h1>"Мама, я в біді" та інші СМС-шахрайства</h1>
+
+                <p class="intro-text">
+                    СМС-шахрайство (або "смішинг") грає на тих самих емоціях, що й email-фішинг: страх, терміновість, цікавість або жадібність. Ось три найпопулярніші схеми, які використовують злочинці.
+                </p>
+
+                <div class="scheme-section">
+                    <div class="scheme-header">
+                        <div class="scheme-icon red"><i class="fas fa-exclamation-triangle"></i></div>
+                        <h2>Схема 1: Гра на емоціях ("Мама, я в біді")</h2>
+                    </div>
+                    
+                    <div class="split-content">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="msg-header">Невідомий номер</div>
+                                <div class="msg-bubble incoming">
+                                    Мамо, у мене проблеми, розбився телефон. Це мій новий номер. Не дзвони, незручно говорити. 
+                                    <br><br>
+                                    Терміново кинь мені 1500 грн на цю картку 5168 **** **** 9012, я потім все поясню.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-content">
+                            <h3><i class="fas fa-brain"></i> Чому це працює?</h3>
+                            <p>Коли батьки бачать таке повідомлення, вмикається паніка. Логіка вимикається, залишається лише бажання негайно допомогти дитині.</p>
+
+                            <h3><i class="fas fa-shield-alt"></i> Як захиститися:</h3>
+                            <ul class="check-list">
+                                <li><strong>Зупинитися.</strong> Вдихніть і не панікуйте.</li>
+                                <li><strong>Перевірити.</strong> Негайно зателефонуйте дитині на її <span style="color: #00bcd4;">СТАРИЙ</span>, відомий вам номер. У 99% випадків вона візьме слухавку.</li>
+                                <li><strong>Голосовий контакт.</strong> Ніколи не переказуйте гроші, поки особисто не почуєте голос.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <div class="scheme-section">
+                    <div class="scheme-header">
+                        <div class="scheme-icon yellow"><i class="fas fa-box-open"></i></div>
+                        <h2>Схема 2: Фальшива посилка</h2>
+                    </div>
+
+                    <div class="split-content reverse">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="msg-header">NovaPost</div>
+                                <div class="msg-bubble incoming">
+                                    Ваша посилка №123456789 прибула, але адреса вказана невірно.
+                                    <br><br>
+                                    Оновіть дані тут: <a href="#">http://nova-poshta-delivery.net</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-content">
+                            <h3><i class="fas fa-search"></i> Чому це працює?</h3>
+                            <p>Зараз усі щось замовляють. Ви думаєте: "Ой, а що я там замовляв?" або "Всього 15 грн мита? Краще заплачу, щоб не втратити посилку".</p>
+
+                            <h3><i class="fas fa-shield-alt"></i> Як захиститися:</h3>
+                            <ul class="check-list">
+                                <li><strong>Запитайте себе:</strong> "А я взагалі щось чекаю?"</li>
+                                <li><strong>Не клікайте.</strong> Ніколи не переходьте за посиланням у СМС.</li>
+                                <li><strong>Офіційний додаток.</strong> Перевірте статус трек-номеру в офіційному додатку пошти.</li>
+                                <li class="danger-text">⚠️ Фальшивий сайт вкраде дані вашої картки (включно з CVV)!</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <div class="scheme-section">
+                    <div class="scheme-header">
+                        <div class="scheme-icon blue"><i class="fas fa-university"></i></div>
+                        <h2>Схема 3: Фальшивий банк</h2>
+                    </div>
+
+                    <div class="split-content">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="msg-header">Privat24_Security</div>
+                                <div class="msg-bubble incoming">
+                                    Вашу картку заблоковано через підозрілу активність! 
+                                    <br><br>
+                                    Терміново зателефонуйте: +38044XXXXXXX або підтвердіть вхід: <a href="#">http://pb-secure-login.com</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-content">
+                            <h3><i class="fas fa-clock"></i> Чому це працює?</h3>
+                            <p>Страх втратити гроші + Терміновість. Людина діє імпульсивно.</p>
+
+                            <h3><i class="fas fa-shield-alt"></i> Як захиститися:</h3>
+                            <ul class="check-list">
+                                <li><strong>Без посилань.</strong> Справжній банк ніколи не надсилає лінки для "розблокування".</li>
+                                <li><strong>Не кажіть паролі.</strong> Навіть "співробітнику безпеки".</li>
+                                <li><strong>Передзвоніть самі.</strong> Але тільки на номер, що вказаний на звороті вашої картки!</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>🌟 Головний висновок</h3>
+                    <p>
+                        Ставтеся до будь-якого СМС із посиланням або проханням грошей з максимальною підозрою. 
+                        <br><br>
+                        <strong>Завжди перевіряйте інформацію через офіційне джерело</strong> (офіційний додаток або дзвінок).
+                    </p>
+                </div>
+
+                <hr class="divider">
+                <p>Ми розібрали шахрайство через email та СМС. Але є ще одне місце, де шахраї дуже активні — <strong>сайти оголошень (OLX та інші)</strong>.</p>
+
+            </div>
+
+            <div class="bottom-nav">
+                <a href="M1_2_T4.html" class="next-button disabled-btn">
+                    НАСТУПНА ТЕМА ➔
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Приватність у соцмережах</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M1_3_T2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <div class="module-title">МОДУЛЬ 1.3: БЕЗПЕЧНИЙ ІНТЕРНЕТ</div>
+            <nav class="topic-nav">
+                
+                <a href="M1_3_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Небезпека Wi-Fi</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">2.</span> Приватність Facebook/Insta</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M1_3_T3.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">3.</span> Чому не варто завантажувати "зламані" програми та фільми з торентів</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="#" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Антивірус</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 1.3 • ТЕМА 2</span>
+                <h1>Як налаштувати приватність у Facebook та Instagram</h1>
+
+                <p class="intro-text">
+                    Коли ви створюєте акаунт, соцмережа хоче, щоб ваші фото бачили всі. 
+                    Ваша мета — зробити так, щоб особистий контент бачили лише ті, кому ви дозволяєте.
+                </p>
+
+                <h2>1. Хто бачить ваші дописи? (Аудиторія)</h2>
+                <p>Це найголовніше налаштування. Перевірте його прямо зараз:</p>
+
+                <div class="social-grid">
+                    
+                    <div class="social-card fb-card">
+                        <div class="card-header">
+                            <i class="fab fa-facebook"></i> Facebook
+                        </div>
+                        <div class="card-body">
+                            <p>При публікації обирайте правильну аудиторію:</p>
+                            
+                            <div class="ui-simulation">
+                                <div class="privacy-option danger-opt">
+                                    <i class="fas fa-globe-americas"></i>
+                                    <div>
+                                        <strong>Public (Загальнодоступно)</strong>
+                                        <span>Бачать усі в інтернеті. ❌</span>
+                                    </div>
+                                </div>
+                                <div class="privacy-option safe-opt">
+                                    <i class="fas fa-user-friends"></i>
+                                    <div>
+                                        <strong>Friends (Друзі)</strong>
+                                        <span>Бачать лише свої. ✅</span>
+                                    </div>
+                                    <i class="fas fa-check check-icon"></i>
+                                </div>
+                                <div class="privacy-option neutral-opt">
+                                    <i class="fas fa-lock"></i>
+                                    <div>
+                                        <strong>Only Me (Лише я)</strong>
+                                        <span>Бачите тільки ви.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-card insta-card">
+                        <div class="card-header">
+                            <i class="fab fa-instagram"></i> Instagram
+                        </div>
+                        <div class="card-body">
+                            <p>Зробіть свій акаунт закритим:</p>
+                            
+                            <div class="insta-switch-container">
+                                <div class="switch-row">
+                                    <span>Публічний акаунт</span>
+                                    <div class="fake-toggle off"></div>
+                                </div>
+                                <div class="switch-desc">Всі бачать ваші сторіз та фото.</div>
+                                
+                                <div class="switch-row">
+                                    <span>Приватний акаунт</span>
+                                    <div class="fake-toggle on"></div>
+                                </div>
+                                <div class="switch-desc good">Бачать лише схвалені підписники. ✅</div>
+                            </div>
+
+                            <div class="action-box">
+                                <strong>Завдання:</strong> Зайдіть у <em>Налаштування -> Приватність</em> і увімкніть перемикач "Приватний акаунт".
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <h2>2. Хто бачить ваші дані?</h2>
+                <p>Шахраї шукають ваш телефон та дату народження для злому паролів.</p>
+
+                <div class="checklist-container">
+                    <div class="checklist-item">
+                        <div class="item-name"><i class="fas fa-phone"></i> Номер телефону</div>
+                        <div class="item-action">Встановіть <strong>"Лише я"</strong></div>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="item-name"><i class="fas fa-envelope"></i> Email адреса</div>
+                        <div class="item-action">Встановіть <strong>"Лише я"</strong></div>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="item-name"><i class="fas fa-birthday-cake"></i> Дата народження</div>
+                        <div class="item-action">Сховайте <strong>Рік народження</strong></div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <h2>3. Вас відмітили на невдалому фото?</h2>
+                <div class="tag-scenario">
+                    <div class="scenario-icon"><i class="fas fa-user-tag"></i></div>
+                    <div class="scenario-text">
+                        <p>Ваш друг відмітив вас на фото з вечірки, і тепер це бачать ваші колеги та родичі?</p>
+                        
+                        <div class="solution-box">
+                            <strong><i class="fas fa-check-circle"></i> Рішення:</strong> 
+                            Увімкніть опцію <em>"Перевіряти дописи, в яких вас позначили"</em> (Налаштування -> Профіль і мітки).
+                        </div>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>🏠 Аналогія: "Цифрова квартира"</h3>
+                    <p>
+                        Ваш профіль — це ваша квартира. Не залишайте вхідні двері відчиненими для всіх перехожих. 
+                        Зробіть так, щоб ваш простір бачили лише ті, кого ви запросили — ваші справжні друзі.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="bottom-nav">
+                <a href="M1_3_T3.html" class="next-button">
+                    НАСТУПНА ТЕМА  ➔
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

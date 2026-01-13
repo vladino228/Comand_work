@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Анатомія фішингу</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M1_2_T2.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <nav class="topic-nav">
+                
+                <a href="M1_2_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Що таке фішинг?</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">2.</span> Анатомія фішингового листа</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M1_2_T3.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">3.</span> Що таке фішинг?</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="#" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Тест: Впіймай хакера</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 1.2 • ТЕМА 2</span>
+                <h1>Анатомія фішингового листа</h1>
+
+                <p class="intro-text">
+                    Уявімо, що ви отримали лист нібито від сервісу <strong>Netflix</strong>. 
+                    Він виглядає важливим: "Проблема з оплатою!". Але давайте придивимось уважніше.
+                </p>
+
+                <div class="email-simulation">
+                    <div class="email-header-line">
+                        <strong>Від:</strong> Netflix <span class="fake-email-addr">&lt;support.netflix@mail-access.com&gt;</span>
+                    </div>
+                    <div class="email-header-line">
+                        <strong>Тема:</strong> 🔴 Проблема з оплатою! Ваш акаунт буде заблоковано.
+                    </div>
+                    <hr style="border: 0; border-top: 1px solid #ddd; margin: 10px 0;">
+                    
+                    <div class="email-body">
+                        <p>Шановний користувач!</p>
+                        <p>Нам не вдалося обробити ваш останній щомісячний платіж. Схоже, дані вашої кредитної картки застаріли.</p>
+                        <p>Щоб уникнути <strong>негайної зупинки</strong> вашого акаунту, ви повинні оновити свою платіжну інформацію.</p>
+                        
+                        <div style="text-align: center; margin: 20px 0;">
+                            <button class="fake-btn">ОНОВИТИ ПЛАТІЖНІ ДАНІ</button>
+                            <br>
+                            <span style="font-size: 12px; color: #555;">(посилання веде на http://netflix-security-update.xyz)</span>
+                        </div>
+
+                        <p>Якщо ви не зробите це протягом 24 годин, ваш акаунт буде видалено.</p>
+                        <p>Дякуємо,<br>Команда Netflix</p>
+                    </div>
+                </div>
+
+                <h2>🕵️ Розбір "Червоних прапорців"</h2>
+                <p>Цей лист — класична підробка. Ось що видає шахраїв:</p>
+
+                <div class="warning-box">
+                    <h3>1. Адреса відправника</h3>
+                    <p>Ім'я "Netflix" написати легко, але поштову адресу підробити важко.</p>
+                    <ul class="speed-list">
+                         <li class="danger">
+                            <span>❌ <strong>Ми бачимо:</strong> support.netflix@mail-access.com</span>
+                        </li>
+                        <li class="success">
+                            <span>✅ <strong>Має бути:</strong> info@netflix.com або support@netflix.com</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <h3>2. Загальне привітання</h3>
+                        <p>⚠️ <em>"Шановний користувач!"</em></p>
+                        <p>Netflix знає ваше ім'я. Справжній лист починався б: "Вітаємо, Андрію!".</p>
+                    </div>
+                    <div class="method-card">
+                        <h3>3. Емоційний тиск</h3>
+                        <p>⚠️ <em>"Негайна зупинка", "24 години"</em></p>
+                        <p>Вас змушують панікувати й діяти швидко, щоб ви не встигли подумати.</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                     <h3>4. Граматичні помилки</h3>
+                     <p>Часто шахраї використовують автоперекладач. Фрази типу <em>"Ваш обліковий запис було скомпрометовано"</em> або дивні закінчення слів — це сигнал небезпеки.</p>
+                </div>
+
+                <h2>🔗 5. Підозріле посилання (Найважливіше!)</h2>
+                <p>Кнопка в листі веде на сайт <code>http://netflix-security-update.xyz</code>.</p>
+
+                <div class="warning-box">
+                    <h3>Чому це пастка?</h3>
+                    <ol style="padding-left: 20px; color: #e0e0e0; font-size: 18px;">
+                        <li style="margin-bottom: 10px;"><strong>HTTP без 'S':</strong> Адреса починається з <code>http://</code>, а не <code>https://</code>. Це означає, що сайт не захищений (немає "замочка").</li>
+                        <li><strong>Дивний домен:</strong> Закінчення <code>.xyz</code> замість <code>.com</code>. Шахраї просто приписали слово "netflix" до чужого сайту.</li>
+                    </ol>
+                </div>
+                
+                <div class="golden-rule-box">
+                    <h3>🌟 Золоте правило</h3>
+                    <p>
+                        Ніколи не вводьте пароль або дані картки, перейшовши за посиланням з листа.
+                        <br><br>
+                        <strong>Що робити?</strong> Відкрийте браузер, вручну введіть <code>netflix.com</code> і перевірте статус в особистому кабінеті.
+                    </p>
+                </div>
+
+                <hr style="border: 0; border-top: 1px solid #2a2a4e; margin: 40px 0;">
+                <p>Ми розібрали фішинговий лист. Але шахраї пишуть не лише листи. У наступній темі ми поговоримо про пастки в СМС.</p>
+
+            </div>
+
+            <div class="bottom-nav">
+                <a href="M1_2_T3.html" class="next-button" style="text-decoration: none;">
+                    НАСТУПНА ТЕМА ➔
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

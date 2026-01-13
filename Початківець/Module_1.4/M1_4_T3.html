@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Небезпечні фото</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M1_4_T3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <nav class="topic-nav">
+                
+                <a href="M1_4_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Що таке "цифровий слід" і чому він важливий</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="M1_4_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span>Як налаштувати приватність у Facebook/Instagram </div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">3.</span> Чому не варто постити фото квитків та документів</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M1_4_T4.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">4.</span> Режим "Інкогніто" — що він насправді дає (а чого НЕ дає)</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 1.4 • ТЕМА 3</span>
+                <h1>Чому не варто постити фото квитків та документів</h1>
+
+                <p class="intro-text">
+                    Зробити селфі з посадковим талоном в аеропорту або похвалитися правами — це популярно, але небезпечно. 
+                    Ви фактично викладаєте ключі до своїх даних у відкритий доступ.
+                </p>
+
+                <div class="danger-card">
+                    <div class="danger-header ticket-bg">
+                        <div class="icon-circle"><i class="fas fa-ticket-alt"></i></div>
+                        <h2>✈️ Небезпека №1: Квитки</h2>
+                    </div>
+                    <div class="danger-body">
+                        <div class="scan-visual">
+                            <div class="barcode">|| ||| || |||</div>
+                            <div class="scan-line"></div>
+                            <div class="scan-text">Сканування даних...</div>
+                        </div>
+                        <p><strong>Штрих-код або QR-код</strong> — це все, що потрібно шахраю.</p>
+                        <ul>
+                            <li><i class="fas fa-user-secret"></i> Він відсканує код за 1 секунду.</li>
+                            <li><i class="fas fa-database"></i> Отримає доступ до вашого бронювання (ПІБ, паспорт, дата).</li>
+                            <li><i class="fas fa-ban"></i> <strong>Найгірше:</strong> Може скасувати ваш рейс або змінити місце.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="danger-card">
+                    <div class="danger-header doc-bg">
+                        <div class="icon-circle"><i class="fas fa-id-card"></i></div>
+                        <h2>💳 Небезпека №2: Документи</h2>
+                    </div>
+                    <div class="danger-body">
+                        <p>Викласти фото паспорта — це подарунок для злочинців. Вони бачать ваше ім'я, дату народження, підпис та номер документа.</p>
+                        <div class="risk-list">
+                            <div class="risk-item">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <span>Онлайн-кредит на ваше ім'я</span>
+                            </div>
+                            <div class="risk-item">
+                                <i class="fas fa-building"></i>
+                                <span>Реєстрація фіктивного бізнесу</span>
+                            </div>
+                            <div class="risk-item">
+                                <i class="fas fa-unlock-alt"></i>
+                                <span>Злом акаунтів через техпідтримку</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="danger-card">
+                    <div class="danger-header home-bg">
+                        <div class="icon-circle"><i class="fas fa-home"></i></div>
+                        <h2>🏠 Небезпека №3: Ключі та Геолокація</h2>
+                    </div>
+                    <div class="danger-body">
+                        <ul class="simple-list">
+                            <li>🔑 <strong>Фото ключів:</strong> Шахрай може зробити дублікат по фото.</li>
+                            <li>📍 <strong>Геолокація "Дім":</strong> Ви показуєте всьому світу, де живете.</li>
+                            <li>📢 <strong>"Ми у відпустці!":</strong> Це сигнал "Квартира порожня, можна грабувати".</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Головний висновок</h3>
+                    <p>
+                        Перш ніж щось опублікувати, запитайте себе: <br>
+                        <em>"Чи не нашкодить мені це, якщо побачить незнайомець з поганими намірами?"</em><br>
+                        Якщо є сумнів — не публікуйте.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M1_4_T4.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

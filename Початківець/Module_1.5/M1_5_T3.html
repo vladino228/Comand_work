@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Хмарний бекап</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M1_5_T3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <a href="M1_5_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Як не втратити всі фото? Знайомство з бекапом</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="M1_5_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Найпростіший бекап: копіюємо важливі файли на флешку</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">3.</span>Хмарний бекап: як увімкнути синхронізацію фото з телефону</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M1_5_T4.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">4.</span> "Мене зламали!" — перші 3 кроки</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 1.5 • ТЕМА 3</span>
+                <h1>Хмарний бекап: як увімкнути синхронізацію фото</h1>
+
+                <p class="intro-text">
+                    Ідея проста: поки ви спите, телефон підключається до Wi-Fi і сам копіює всі фото в "хмару". 
+                    Навіть якщо телефон вкрадуть, спогади залишаться.
+                </p>
+
+                <div class="sync-visual">
+                    <div class="device"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="sync-arrows">
+                        <span><i class="fas fa-wifi"></i> Sync</span>
+                        <div class="dots"></div>
+                    </div>
+                    <div class="cloud-icon"><i class="fas fa-cloud"></i></div>
+                </div>
+
+                <h2>Оберіть ваш пристрій:</h2>
+
+                <div class="platforms-grid">
+                    
+                    <div class="platform-card android">
+                        <div class="p-header">
+                            <i class="fab fa-android"></i> Android / Google Photos
+                        </div>
+                        <div class="p-body">
+                            <ol>
+                                <li>Відкрийте <strong>Google Фото</strong> (кольорова вертушка).</li>
+                                <li>Натисніть на <strong>іконку профілю</strong> (справа зверху).</li>
+                                <li>Виберіть <strong>Налаштування фото</strong>.</li>
+                                <li>Знайдіть пункт <strong>Автозавантаження</strong>.</li>
+                                <li>Переконайтеся, що перемикач <span class="toggle-on">УВІМКНЕНО</span>.</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="platform-card ios">
+                        <div class="p-header">
+                            <i class="fab fa-apple"></i> iPhone / iCloud
+                        </div>
+                        <div class="p-body">
+                            <ol>
+                                <li>Зайдіть у <strong>Налаштування</strong> (сіра шестірня).</li>
+                                <li>Натисніть на <strong>Ваше ім'я</strong> (саме верхнє).</li>
+                                <li>Виберіть <strong>iCloud</strong>.</li>
+                                <li>Виберіть <strong>Фотографії</strong>.</li>
+                                <li>Увімкніть <strong>"Фото в iCloud"</strong> (або "Синхронізація").</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                </div>
+
+                <hr class="divider">
+
+                <h2>❓ Що треба пам'ятати?</h2>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="i-icon"><i class="fas fa-hdd"></i></div>
+                        <h3>Обсяг сховища</h3>
+                        <div class="storage-comparison">
+                            <div class="s-row">
+                                <span class="label"><i class="fab fa-apple"></i> iCloud:</span>
+                                <span class="val bad">5 ГБ</span> (Дуже мало!)
+                            </div>
+                            <div class="s-row">
+                                <span class="label"><i class="fab fa-google"></i> Google:</span>
+                                <span class="val good">15 ГБ</span> (Достатньо надовго)
+                            </div>
+                        </div>
+                        <p class="small-text">Якщо місце закінчиться, доведеться докупити (~$1/міс).</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="i-icon"><i class="fas fa-wifi"></i></div>
+                        <h3>Тільки Wi-Fi</h3>
+                        <p>Автозавантаження зазвичай працює тільки через Wi-Fi, щоб не "з'їсти" ваш мобільний інтернет. Підключайтеся регулярно!</p>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Висновок</h3>
+                    <p>
+                        Це найважливіше налаштування телефону. 
+                        Навіть якщо доведеться платити $1 на місяць за місце — це мізерна ціна за порятунок тисяч фотографій.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M1_5_T4.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

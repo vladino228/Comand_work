@@ -1,0 +1,158 @@
+/* === БАЗОВІ СТИЛІ (Успадковані) === */
+* { box-sizing: border-box; }
+body {
+    margin: 0; padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+}
+a { text-decoration: none; color: inherit; }
+
+/* === ШАПКА === */
+.fixed-header {
+    position: fixed; top: 0; left: 0; width: 100%; height: 80px;
+    background-color: #1a1a2e; border-bottom: 1px solid #2a2a4e;
+    z-index: 1000; display: flex; align-items: center;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+}
+.header-container {
+    width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 30px;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.logo-text { font-size: 24px; font-weight: 700; color: #ffffff; }
+.header-right { display: flex; align-items: center; gap: 30px; }
+.top-nav { display: flex; gap: 20px; }
+.top-nav a { font-weight: 600; color: #e0e0e0; transition: color 0.3s; }
+.top-nav a:hover { color: #00bcd4; }
+.profile-btn-header {
+    background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 30px;
+    font-weight: 600; font-size: 14px; border: 1px solid rgba(255,255,255,0.2);
+    display: flex; align-items: center; gap: 8px; color: #fff; transition: 0.3s;
+}
+.profile-btn-header:hover { background: #00bcd4; color: #1a1a2e; border-color: #00bcd4; }
+
+/* === LAYOUT & SIDEBAR === */
+.layout-wrapper { margin-top: 80px; display: flex; min-height: calc(100vh - 80px); }
+.sidebar {
+    width: 320px; position: fixed; top: 80px; left: 0; bottom: 0;
+    background-color: #151525; border-right: 1px solid #2a2a4e;
+    overflow-y: auto; padding: 30px 20px; z-index: 10;
+}
+.topic-nav { display: flex; flex-direction: column; gap: 15px; }
+.nav-item {
+    display: flex; justify-content: space-between; align-items: center; padding: 15px;
+    background: rgba(255, 255, 255, 0.03); border-radius: 12px; border: 1px solid transparent;
+    transition: 0.3s; cursor: pointer;
+}
+.nav-item:hover { background: rgba(255, 255, 255, 0.07); transform: translateX(5px); }
+.nav-item.active {
+    background: rgba(0, 188, 212, 0.1); border-color: #00bcd4;
+    box-shadow: 0 0 15px rgba(0, 188, 212, 0.2);
+}
+.nav-text { font-size: 14px; font-weight: 600; padding-right: 10px; }
+.topic-num { color: #00bcd4; margin-right: 5px; }
+.progress-circle {
+    width: 45px; height: 45px; border-radius: 50%; background-color: #2a2a4e;
+    display: flex; justify-content: center; align-items: center; font-size: 12px;
+    font-weight: 700; color: #00bcd4;
+}
+.active-circle { background-color: #00bcd4; color: #1a1a2e; box-shadow: 0 0 10px #00bcd4; }
+.locked { opacity: 0.5; pointer-events: none; }
+
+/* === MAIN CONTENT === */
+.main-content {
+    margin-left: 320px; flex: 1; padding: 40px 80px;
+    background-image: radial-gradient(circle at 10% 20%, rgba(0, 188, 212, 0.03), transparent 30%);
+    min-height: 100vh;
+}
+.content-container { max-width: 900px; margin: 0 auto; }
+.topic-badge { color: #00bcd4; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; font-size: 14px; }
+h1 { font-size: 36px; margin: 10px 0 30px; color: #fff; }
+.intro-text { font-size: 18px; line-height: 1.6; margin-bottom: 40px; color: #c0c4d0; }
+
+/* === СХЕМИ ШАХРАЙСТВА === */
+.scheme-section { margin-bottom: 50px; }
+.scheme-header { display: flex; align-items: center; gap: 15px; margin-bottom: 25px; }
+.scheme-icon {
+    width: 50px; height: 50px; border-radius: 12px; display: flex;
+    justify-content: center; align-items: center; font-size: 24px; color: #fff;
+}
+.red { background: rgba(239, 68, 68, 0.2); color: #ef4444; border: 1px solid #ef4444; }
+.yellow { background: rgba(234, 179, 8, 0.2); color: #eab308; border: 1px solid #eab308; }
+.blue { background: rgba(59, 130, 246, 0.2); color: #3b82f6; border: 1px solid #3b82f6; }
+
+.scheme-header h2 { margin: 0; font-size: 24px; color: #fff; border: none; padding: 0; }
+
+/* Розділення контенту (Телефон зліва, Текст справа) */
+.split-content { display: flex; gap: 40px; align-items: flex-start; }
+.split-content.reverse { flex-direction: row-reverse; }
+
+.text-content { flex: 1; }
+.text-content h3 { color: #00bcd4; font-size: 18px; margin-top: 0; display: flex; align-items: center; gap: 10px; }
+.text-content p { color: #ccc; line-height: 1.6; margin-bottom: 20px; }
+
+/* === ІМІТАЦІЯ ТЕЛЕФОНУ (Phone Mockup) === */
+.phone-mockup {
+    width: 280px; flex-shrink: 0; background: #111; border-radius: 30px;
+    padding: 10px; border: 4px solid #333; box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.phone-screen {
+    background: #222; border-radius: 20px; padding: 15px; min-height: 300px;
+    position: relative; font-family: sans-serif;
+}
+.msg-header {
+    text-align: center; color: #fff; font-size: 12px; margin-bottom: 20px; opacity: 0.7; border-bottom: 1px solid #333; padding-bottom: 10px;
+}
+.msg-bubble {
+    background: #333; color: #fff; padding: 12px 15px; border-radius: 15px;
+    font-size: 13px; line-height: 1.4; position: relative; margin-bottom: 10px;
+}
+.msg-bubble.incoming {
+    border-bottom-left-radius: 2px; margin-right: 20px;
+}
+.msg-bubble::before {
+    content: ''; position: absolute; bottom: 0; left: -8px; width: 10px; height: 10px;
+    background: #333; border-bottom-right-radius: 10px; z-index: 0;
+}
+.msg-bubble a { color: #3b82f6; text-decoration: underline; }
+
+/* СПИСКИ */
+.check-list { list-style: none; padding: 0; }
+.check-list li {
+    padding: 10px 0; border-bottom: 1px solid #2a2a4e; color: #ddd; font-size: 16px;
+}
+.danger-text { color: #ef4444 !important; font-weight: bold; border-bottom: none !important; }
+
+/* GOLDEN RULE & DIVIDER */
+.golden-rule-box {
+    background: linear-gradient(135deg, rgba(0, 188, 212, 0.1), rgba(0, 188, 212, 0.05));
+    border: 1px solid #00bcd4; padding: 30px; border-radius: 20px; margin: 40px 0; text-align: center;
+}
+.golden-rule-box h3 { color: #00bcd4; margin-top: 0; font-size: 22px; }
+.golden-rule-box p { color: #fff; font-size: 18px; line-height: 1.6; }
+.divider { border: 0; border-top: 1px solid #2a2a4e; margin: 50px 0; }
+
+/* BOTTOM NAV */
+.bottom-nav {
+    display: flex; justify-content: flex-end; padding-top: 30px;
+}
+.next-button {
+    background: linear-gradient(45deg, #00bcd4, #008ba3); color: #1a1a2e;
+    padding: 15px 40px; border-radius: 50px; font-weight: 700; transition: 0.3s;
+}
+.next-button:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(0,188,212,0.4); }
+
+/* Адаптивність */
+@media (max-width: 900px) {
+    .fixed-header { height: auto; flex-direction: column; padding: 10px 0; }
+    .header-container { flex-direction: column; gap: 10px; }
+    .layout-wrapper { margin-top: 120px; flex-direction: column; }
+    .sidebar { position: relative; width: 100%; top: 0; height: auto; border-right: none; }
+    .main-content { margin-left: 0; padding: 20px; }
+    .split-content, .split-content.reverse { flex-direction: column; align-items: center; }
+    .phone-mockup { width: 100%; max-width: 300px; }
+}
+
+/* Анімація появи */
+.fade-in { animation: fadeIn 0.8s ease-out forwards; opacity: 0; transform: translateY(20px); }
+@keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }

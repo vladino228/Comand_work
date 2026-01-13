@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Знайомство з бекапом</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M1_5_T1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <nav class="topic-nav">
+                
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">1.</span> Як не втратити всі фото? Знайомство з бекапом</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M1_5_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Найпростіший бекап: копіюємо важливі файли на флешку</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="#" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">3.</span> Хмарний бекап: як увімкнути синхронізацію фото з телефону</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+                <a href="#" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> "Мене зламали!" — перші 3 кроки</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 1.5 • ТЕМА 1</span>
+                <h1>Як не втратити всі фото? Знайомство з бекапом</h1>
+
+                <p class="intro-text">
+                    Уявіть, що всі ваші фото за 10 років зберігаються лише на телефоні. 
+                    А тепер уявіть найгірший сценарій...
+                </p>
+
+                <div class="scenarios-grid">
+                    <div class="scenario-item">
+                        <i class="fas fa-tint"></i>
+                        <span>Впав у воду</span>
+                    </div>
+                    <div class="scenario-item">
+                        <i class="fas fa-user-secret"></i>
+                        <span>Вкрали</span>
+                    </div>
+                    <div class="scenario-item">
+                        <i class="fas fa-hammer"></i>
+                        <span>Зламався</span>
+                    </div>
+                    <div class="scenario-item">
+                        <i class="fas fa-virus"></i>
+                        <span>Вірус</span>
+                    </div>
+                </div>
+
+                <div class="definition-box">
+                    <h3>💾 Що таке "Бекап"?</h3>
+                    <p>Бекап (Backup) — це просто копія ваших важливих файлів, яка зберігається в іншому, безпечному місці.</p>
+                </div>
+
+                <h2>🤔 Що потрібно копіювати?</h2>
+                <ul class="priority-list">
+                    <li><i class="fas fa-images"></i> <strong>Особисті фото та відео</strong> (Найважливіше!)</li>
+                    <li><i class="fas fa-file-alt"></i> <strong>Документи</strong> (диплом, робочі файли, скани)</li>
+                    <li><i class="fas fa-address-book"></i> <strong>Контакти</strong> (якщо немає синхронізації)</li>
+                </ul>
+
+                <hr class="divider">
+
+                <h2>📍 Два способи зберегти дані</h2>
+                <div class="backup-comparison">
+                    
+                    <div class="b-card physical">
+                        <div class="b-header">
+                            <i class="fas fa-hdd"></i> Фізичний (Офлайн)
+                        </div>
+                        <div class="b-body">
+                            <p>Копія на флешку або диск, який можна потримати в руках.</p>
+                            <ul>
+                                <li class="good"><i class="fas fa-plus"></i> Повний контроль, не треба інтернету.</li>
+                                <li class="bad"><i class="fas fa-minus"></i> Можна загубити, може згоріти при пожежі.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="b-card cloud">
+                        <div class="b-header">
+                            <i class="fas fa-cloud"></i> Хмарний (Онлайн)
+                        </div>
+                        <div class="b-body">
+                            <p>Завантаження на Google Drive, iCloud, OneDrive.</p>
+                            <ul>
+                                <li class="good"><i class="fas fa-plus"></i> Дані в безпеці, навіть якщо дім згорить. Автоматично.</li>
+                                <li class="bad"><i class="fas fa-minus"></i> Потрібен інтернет. Обмежене місце безкоштовно.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Правило двох місць</h3>
+                    <p>
+                        Ваші дані не існують по-справжньому, доки вони не зберігаються 
+                        <strong>щонайменше у двох різних місцях</strong> (наприклад, телефон + хмара).
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M1_5_T2.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

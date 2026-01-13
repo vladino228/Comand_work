@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Шахрайство на OLX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M1_2_T4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        .bottom-nav {
+            display: flex !important; /* !important змушує браузер слухати цю команду */
+            justify-content: flex-end !important; /* Вирівнювання по правому краю */
+            width: 100%;
+            padding-top: 30px;
+            border-top: 1px solid #2a2a4e;
+            margin-top: 50px;
+        }
+
+        .next-button {
+            background: linear-gradient(45deg, #00bcd4, #008ba3);
+            color: #1a1a2e;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 188, 212, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .next-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0,188,212,0.6);
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <nav class="topic-nav">
+                <a href="M1_2_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Що таке фішинг?</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+                <a href="M1_2_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Анатомія листа</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+                <a href="M1_2_T3.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">3.</span> СМС-пастки</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">4.</span> OLX та маркетплейси</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 1.2 • ТЕМА 4</span>
+                <h1>Шахрайство на OLX (та інших маркетплейсах)</h1>
+
+                <p class="intro-text">
+                    На сайтах оголошень шахраї полюють як на покупців, так і на продавців. 
+                    Їхній улюблений інструмент — підробка послуги "Безпечна доставка".
+                </p>
+
+                <div class="scheme-section">
+                    <div class="scheme-header">
+                        <div class="scheme-icon red"><i class="fas fa-user-ninja"></i></div>
+                        <h2>Схема 1: Ви — Продавець (Фальшивий Покупець)</h2>
+                    </div>
+                    
+                    <p>Це найпоширеніша схема. Ви продаєте товар, а шахрай вдає, що вже оплатив його.</p>
+
+                    <div class="chat-simulation">
+                        <div class="chat-header"><i class="fab fa-viber"></i> Viber / Telegram (Сторонній чат)</div>
+                        <div class="chat-body">
+                            <div class="message incoming">
+                                <div class="msg-sender">Олег (Покупець)</div>
+                                <div class="msg-text">Добрий день! Беру ваш візочок. Вже оформив OLX Доставку, вам треба тільки підтвердити отримання коштів.</div>
+                            </div>
+                            <div class="message incoming">
+                                <div class="msg-sender">Олег (Покупець)</div>
+                                <div class="msg-text">Ось посилання, натисніть "Отримати кошти": <br> 
+                                <span class="fake-link">olx-delivery-ua.xyz/receive/12345</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="browser-mockup">
+                        <div class="browser-bar">
+                            <div class="dots"><span></span><span></span><span></span></div>
+                            <div class="address-bar dangerous">http://olx-delivery-ua.xyz <span class="warning-tag">ФЕЙК!</span></div>
+                        </div>
+                        <div class="browser-content">
+                            <h3>Отримання коштів</h3>
+                            <p>Введіть дані картки для зарахування:</p>
+                            <div class="fake-form">
+                                <input type="text" placeholder="Номер картки" disabled>
+                                <div class="row">
+                                    <input type="text" placeholder="Термін" disabled>
+                                    <input type="text" class="danger-input" placeholder="CVV (!!!)" disabled>
+                                </div>
+                                <input type="text" class="danger-input" placeholder="Баланс картки (!!!)" disabled>
+                                <button class="fake-btn">ОТРИМАТИ ГРОШІ</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="warning-box">
+                        <h3><i class="fas fa-skull-crossbones"></i> Що відбувається насправді?</h3>
+                        <p>
+                            Як тільки ви вводите <strong>CVV-код</strong> та <strong>Баланс</strong> — ви не отримуєте гроші, а віддаєте доступ до свого рахунку. Шахрай списує все під нуль.
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>🛡️ Як захиститися (Запам'ятайте!):</h3>
+                        <ul>
+                            <li><strong>Ніколи не переходьте у Viber/Telegram.</strong> Спілкуйтеся тільки в чаті OLX.</li>
+                            <li><strong>Для ОТРИМАННЯ грошей потрібен тільки номер картки.</strong> CVV-код, термін дії та баланс потрібні тільки тому, хто ПЛАТИТЬ.</li>
+                            <li><strong>Справжня доставка</strong> не надсилає посилань. Усі статуси змінюються автоматично в особистому кабінеті OLX.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <div class="scheme-section">
+                    <div class="scheme-header">
+                        <div class="scheme-icon yellow"><i class="fas fa-shopping-cart"></i></div>
+                        <h2>Схема 2: Ви — Покупець (Фальшивий Продавець)</h2>
+                    </div>
+
+                    <p>Ви знайшли товар за супер ціною. Продавець каже: "Багато бажаючих, скиньте 200 грн передоплати".</p>
+                    
+                    <div class="rules-grid">
+                        <div class="rule-card">
+                            <div class="icon">🚫</div>
+                            <h3>Ніяких передоплат</h3>
+                            <p>Не надсилайте гроші на картку незнайомцям, навіть "за доставку".</p>
+                        </div>
+                        <div class="rule-card">
+                            <div class="icon">🔗</div>
+                            <h3>Тільки офіційна кнопка</h3>
+                            <p>Тисніть "Купити з доставкою" тільки на самому сайті оголошення.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bottom-nav" style="display: flex; justify-content: flex-end; width: 100%;">
+                    <a href="../Module_1.3/M1_3_T1.html" class="next-button">
+                        ПЕРЕЙТИ ДО НАСТУПНОГО МОДУЛЯ ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Тема 3</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Topic_3.css"> 
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <nav class="topic-nav">
+                <a href="Topic_1.html" id="nav-topic-1" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Чому ваш пароль "123456" — це проблема?</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="Topic_2.html" id="nav-topic-2" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Як створити надійний пароль</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">3.</span> Двофакторна автентифікація (2FA)</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="Topic_4.html" id="nav-topic-4" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Оновлення ПЗ та безпека</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">ТЕМА 3</span>
+                <h1>Що таке двофакторна автентифікація (2FA) і чому її треба увімкнути</h1>
+
+                <p class="intro-text">
+                    Повернемося до нашої аналогії з домом. Ваш пароль — це ключ. Але що станеться, якщо хтось цей ключ вкраде або зробить копію?
+                    Якщо у вас лише один замок (пароль), злодій просто відчинить двері.
+                </p>
+
+                <div class="info-box">
+                    <h3>🛡️ Другий замок</h3>
+                    <p>Двофакторна автентифікація (2FA) — це другий, додатковий замок на ваших дверях. Він працює за принципом:</p>
+                    <div class="methods-grid" style="margin-top: 15px;">
+                        <div class="method-card">
+                            <h3>🧠 Фактор 1</h3>
+                            <p><strong>Те, що ви знаєте</strong><br>(Ваш пароль)</p>
+                        </div>
+                        <div class="method-card">
+                            <h3>📱 Фактор 2</h3>
+                            <p><strong>Те, що у вас є</strong><br>(Ваш телефон)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>⚙️ Як це працює на практиці?</h2>
+                <p>Уявімо, ви вмикаєте 2FA на своєму Google-акаунті. Тепер процес входу виглядатиме так:</p>
+                
+                <ul class="speed-list">
+                    <li>1️⃣ Ви вводите свій логін та пароль (перший замок).</li>
+                    <li>2️⃣ Google запитує: <em>"Доведіть, що це ви"</em> і надсилає SMS.</li>
+                    <li>3️⃣ Ви отримуєте код, наприклад, <code>G-123456</code>.</li>
+                    <li>4️⃣ Ви вводите цей код на сайті.</li>
+                    <li class="success">5️⃣ Двері відчиняються! ✅</li>
+                </ul>
+
+                <h2>🛡️ Чому це так важливо?</h2>
+                <div class="warning-box">
+                    <h3>Сценарій зі зломом:</h3>
+                    <p>Уявіть, що шахрай десь у іншому місті зміг вкрасти ваш пароль.</p>
+                    <ol style="margin-left: 20px; margin-top: 10px;">
+                        <li>Шахрай вводить логін і пароль.</li>
+                        <li>Сайт просить код з SMS.</li>
+                        <li>SMS приходить <strong>на ВАШ телефон</strong>, який у вас у кишені.</li>
+                        <li>Шахрай бачить екран "Введіть код", але коду в нього немає.</li>
+                    </ol>
+                    <p style="color: #ef4444; font-weight: bold; margin-top: 15px;">⛔ Результат: Він не може увійти. Ваш акаунт у повній безпеці.</p>
+                </div>
+
+                <p><strong>Головний висновок:</strong> Двофакторна автентифікація — це найпотужніший спосіб захисту. Навіть якщо ваш пароль "123456" (чого робити не варто!), зловмисник не пройде далі без вашого телефону.</p>
+                <p><em>Ми захистили вхід до акаунту. Але є ще одна річ, яку потрібно робити регулярно, щоб ваш "дім" залишався міцним. Про це — у наступній темі.</em></p>
+
+            </div>
+
+            <div class="bottom-nav">
+                <button id="complete-btn" class="next-button">
+                    ПЕРЕЙТИ ДАЛІ <span class="arrow">→</span>
+                </button>
+            </div>
+        </main>
+    </div>
+
+
+    <script src="Topic_3.js"></script>
+    <script src="sidebar.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Тема 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Topic_2.css"> 
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a>  
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../level.html">Курси</a> 
+                    <a href="../team.html">Про нас</a> 
+                </nav>
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <nav class="topic-nav">
+                <a href="Topic_1.html" id="nav-topic-1" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Чому ваш пароль "123456" — це проблема?</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">2.</span> Як створити надійний пароль</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="Topic_3.html" id="nav-topic-3" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">3.</span> Двофакторна автентифікація (2FA)</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+                <a href="Topic_4.html" id="nav-topic-4" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Оновлення ПЗ та безпека</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">ТЕМА 2</span>
+                <h1>Як створити пароль, який легко запам'ятати, але важко зламати</h1>
+
+                <p class="intro-text">
+                    Більшість людей думає, що надійний пароль — це набір випадкових символів, на кшталт <code>8!bZ$q(rF*</code>.
+                    <br>
+                    <strong>Проблема?</strong> Так, його важко зламати. Але його так само неможливо запам'ятати. Ви просто запишете його на стікері біля монітора, і вся безпека зникне. Забудьте про це. Є набагато кращий метод.
+                </p>
+
+                <h2>👑 Головне правило: Довжина важливіша за складність</h2>
+                <p>
+                    Для комп'ютера-зломщика пароль <code>MyP@ssword!</code> (12 символів) набагато простіший, ніж пароль <code>ЗеленийКітСтрибаєЧерезПаркан</code> (30 символів).
+                </p>
+                <div class="info-box">
+                    <h3>Чому?</h3>
+                    <p>Боту легко перебрати всі комбінації символів, але дуже довго вгадувати довгу осмислену фразу. Тому ми будемо створювати <strong>"парольні фрази"</strong>.</p>
+                </div>
+
+                <h2>💡 Метод 1: Пароль-речення</h2>
+                <p>Візьміть будь-яку фразу, яку ви легко запам'ятаєте, і трохи її модифікуйте.</p>
+                
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <h3>1. Фраза</h3>
+                        <p>"Я люблю їсти піцу по п'ятницях о 8 вечора"</p>
+                    </div>
+                    <div class="method-card">
+                        <h3>2. Перші літери</h3>
+                        <p>Залишаємо тільки початок слів: <code>Ялїппп8в</code></p>
+                    </div>
+                </div>
+
+                <p><strong>3. Додаємо "родзинку":</strong></p>
+                <ul>
+                    <li>Зробимо деякі літери великими: <code>ЯЛїпПп8в</code></li>
+                    <li>Додамо символ в кінці: <code>ЯЛїпПп8в!</code></li>
+                </ul>
+                <p>Цей пароль надійний, і ви завжди можете згадати його, просто прокрутивши в голові улюблену фразу.</p>
+
+                <h2>💡 Метод 2 (Найкращий): Чотири випадкові слова</h2>
+                <p>Це найпростіший і найбезпечніший метод. Подивіться навколо себе. Що ви бачите?</p>
+                
+                <ul class="speed-list">
+                    <li>🛋️ Стіл</li>
+                    <li>💡 Лампа</li>
+                    <li>🐈 Кіт</li>
+                    <li>📚 Книжка</li>
+                </ul>
+
+                <div style="text-align: center; margin: 30px 0;">
+                    <p style="margin-bottom: 10px;">Ваш новий супер-пароль:</p>
+                    <code style="font-size: 1.5em; padding: 10px 20px; color: #00bcd4; border: 1px solid #00bcd4;">СтілЛампаКітКнижка</code>
+                </div>
+
+                <div class="info-box">
+                    <h3>Чому це геніально:</h3>
+                    <ol style="margin-left: 20px;">
+                        <li><strong>Легко запам'ятати:</strong> Це реальні слова.</li>
+                        <li><strong>Неймовірно довго:</strong> Цей пароль має 21 літеру!</li>
+                        <li><strong>Дуже безпечно:</strong> Бот не знайде таку комбінацію в словнику. На злом підуть тисячі років.</li>
+                    </ol>
+                    <p style="margin-top: 10px; font-size: 0.9em; opacity: 0.8;">Порада: Додайте цифру для ідеального захисту: <code>СтілЛampаКітКнижка25</code></p>
+                </div>
+
+                <div class="warning-box">
+                    <h3>🚫 Чого ТОЧНО не варто робити:</h3>
+                    <ul>
+                        <li>Не використовуйте особисту інформацію: <code>Yana1995</code>, <code>Kyiv2024</code>. Це перше, що спробують підібрати.</li>
+                        <li>Не використовуйте прості заміни: <code>P@ssword</code> або <code>1L0veYou</code>. Боти знають ці хитрощі.</li>
+                        <li><strong>Ніколи не використовуйте один і той же пароль на різних сайтах!</strong></li>
+                    </ul>
+                </div>
+
+                <p><strong>Висновок:</strong> Гарний пароль — це не набір випадкових символів, а довга фраза, яку легко пам'ятати вам, але неможливо вгадати боту.</p>
+
+            </div>
+
+            <div class="bottom-nav">
+                <button id="complete-btn" class="next-button">
+                    ПЕРЕЙТИ ДАЛІ <span class="arrow">→</span>
+                </button>
+            </div>
+        </main>
+    </div>
+    
+
+    <script src="sidebar.js"></script>
+    <script src="Topic_2.js"></script>
+
+</body>
+</html>

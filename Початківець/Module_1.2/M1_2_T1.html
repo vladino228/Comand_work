@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Що таке фішинг?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M1_2_T1.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <nav class="topic-nav">
+                
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">1.</span> Що таке фішинг?</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M1_2_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Анатомія фішингового листа</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="#" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">3.</span> Психологія шахраїв</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+                <a href="#" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Тест: Впіймай хакера</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 1.2 • ТЕМА 1</span>
+                <h1>Що таке фішинг? Вчимося бачити "червоні прапорці"</h1>
+
+                <div class="info-box">
+                    <h3>🎣 Що таке фішинг?</h3>
+                    <p>Назва <strong>"фішинг" (Phishing)</strong> походить від англійського <em>fishing</em> — риболовля.</p>
+                    <p>Шахраї закидають "наживку" (фальшивий лист, СМС або повідомлення) і сподіваються, що хтось "клюне" — тобто натисне на посилання або введе свої особисті дані.</p>
+                </div>
+
+                <p>Мета фішингу — змусити вас добровільно віддати шахраям ваші логіни, паролі, номери банківських карток або інші цінні дані.</p>
+
+                <h2>👥 Під кого маскуються шахраї?</h2>
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <h3>🏦 Банки</h3>
+                        <p>ПриватБанк, Монобанк та інші фінансові установи.</p>
+                    </div>
+                    <div class="method-card">
+                        <h3>🎬 Сервіси</h3>
+                        <p>Google, Facebook, Netflix, Instagram.</p>
+                    </div>
+                    <div class="method-card">
+                        <h3>📦 Доставка</h3>
+                        <p>Нова Пошта, Укрпошта, DHL.</p>
+                    </div>
+                    <div class="method-card">
+                        <h3>🏛️ Держава</h3>
+                        <p>Дія, Податкова служба, Пенсійний фонд.</p>
+                    </div>
+                </div>
+
+                <h2>🚩 Вчимося бачити "Червоні прапорці"</h2>
+                <p>Шукайте ці ознаки небезпеки у кожному підозрілому повідомленні:</p>
+
+                <div class="warning-box">
+                    <h3>1. Емоційний тиск та терміновість</h3>
+                    <p>Шахраї хочуть, щоб ви панікували і діяли негайно, не встигнувши подумати.</p>
+                    <ul>
+                        <li>⚠️ <em>"Ваш акаунт буде заблоковано через 24 години!"</em></li>
+                        <li>⚠️ <em>"Ви виграли приз! Заберіть його негайно!"</em></li>
+                    </ul>
+                    <p><strong>Правило:</strong> Якщо вас кваплять або лякають — зупиніться. Справжні компанії так не роблять.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>2. Дивна адреса відправника</h3>
+                    <p>Завжди дивіться на повну адресу, а не лише на ім'я відправника.</p>
+                    <ul class="speed-list">
+                         <li class="danger">
+                            <span>❌ support-123@gmail.com (у компаній свій домен)</span>
+                        </li>
+                        <li class="danger">
+                            <span>❌ support@privatbank.xyz (.xyz — ознака шахраїв)</span>
+                        </li>
+                        <li class="success">
+                            <span>✅ info@novaposhta.ua (офіційний домен)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <h3>3. Загальні привітання</h3>
+                        <p>⚠️ "Шановний клієнте!", "Дорогий користувачу!". Справжній сервіс звернеться за ім'ям: "Доброго дня, Олено!".</p>
+                    </div>
+                    <div class="method-card">
+                        <h3>4. Підозрілі вкладення</h3>
+                        <p>⚠️ Банки не надсилають файли .zip, .exe або .rar. Відкриття такого файлу може заразити пристрій вірусом.</p>
+                    </div>
+                </div>
+
+                <hr style="border: 0; border-top: 1px solid #2a2a4e; margin: 40px 0;">
+                <p>Ми розглянули основні ознаки фішингу. У наступній темі ми детально розберемо, як виглядає типовий фальшивий лист.</p>
+
+            </div>
+
+            <div class="bottom-nav">
+                <a href="M1_2_T2.html" class="next-button" style="text-decoration: none;">
+                    ДО АНАТОМІЇ ЛИСТА ➔
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

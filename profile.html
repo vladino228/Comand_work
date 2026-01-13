@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профіль Кібер-Агента | Cyberlingo</title>
+    <link rel="stylesheet" href="profile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="profile-page">
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="index.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="level.html">Курси</a> 
+                    <a href="team.html">Про нас</a> 
+                </nav>
+                <a href="profile.html" class="profile-btn-header active">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="profile-header">
+            <div class="avatar-container">
+                <div class="avatar-glow"></div>
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="Avatar" class="user-avatar">
+                <div class="user-level" id="user-level-badge">LVL 1</div>
+            </div>
+            <div class="user-info">
+                <h1 class="glitch" data-text="Agent_Cyber">Agent_Cyber</h1>
+                <p class="user-rank" id="user-rank-text">Завантаження статусу...</p>
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <span class="stat-value" id="xp-counter">0</span>
+                        <span class="stat-label">Cyber XP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="dashboard-grid">
+            <section class="grid-card courses-progress">
+                <h3><i class="fas fa-terminal"></i> Ваш прогрес у курсі</h3>
+                <div class="course-item">
+                    <div class="course-info">
+                        <span id="active-course-name">Курс: Початківець</span>
+                        <span class="percent" id="course-percent">0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="course-fill" style="width: 0%"></div>
+                    </div>
+                </div>
+                <p id="course-info-text" style="font-size: 14px; color: #888; margin-top: 10px;">Пройдено тем: 0</p>
+            </section>
+
+            <section class="grid-card achievements">
+                <h3><i class="fas fa-award"></i> Досягнення</h3>
+                <div class="badges-grid">
+                    <div class="badge lock" id="badge-1" title="Перший крок"><i class="fas fa-bolt"></i></div>
+                    <div class="badge lock" id="badge-half" title="Екватор"><i class="fas fa-star"></i></div>
+                    <div class="badge lock" id="badge-finish" title="Випускник"><i class="fas fa-crown"></i></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="profile.js"></script>
+</body>
+</html>
