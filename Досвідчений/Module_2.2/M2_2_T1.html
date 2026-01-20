@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Spear Phishing & Whaling</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_2_T1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">1.</span> Spear Phishing & Whaling</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M2_2_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Аналіз заголовків (Headers)</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="M2_2_T3.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">3.</span> Vishing та Діпфейки</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+                <a href="M2_2_T4.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Doxing (Деанонімізація)</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.2 • ТЕМА 1</span>
+                <h1>Spear Phishing та Whaling: цільові атаки</h1>
+
+                <p class="intro-text">
+                    Масовий фішинг легко помітити. Але що, якщо лист написаний спеціально для вас, враховує вашу посаду і стиль спілкування? 
+                    Це вже професійний рівень.
+                </p>
+
+                <div class="attack-types">
+                    
+                    <div class="type-card spear">
+                        <div class="tc-header">
+                            <i class="fas fa-bullseye"></i> Spear Phishing
+                        </div>
+                        <div class="tc-body">
+                            <p><strong>Ціль:</strong> Конкретна людина або відділ.</p>
+                            <ul>
+                                <li><i class="fas fa-search"></i> Використовують дані з соцмереж (LinkedIn, FB).</li>
+                                <li><i class="fas fa-envelope-open-text"></i> Лист виглядає логічним і доречним.</li>
+                                <li><i class="fas fa-user-friends"></i> Імітують колег або партнерів.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="type-card whaling">
+                        <div class="tc-header">
+                            <i class="fas fa-user-tie"></i> Whaling ("Полювання на китів")
+                        </div>
+                        <div class="tc-body">
+                            <p><strong>Ціль:</strong> Керівники (CEO, CFO, Директори).</p>
+                            <ul>
+                                <li><i class="fas fa-money-bill-wave"></i> Мета: Великі фінансові перекази або доступ до секретів.</li>
+                                <li><i class="fas fa-stopwatch"></i> Розрахунок на зайнятість керівника.</li>
+                                <li><i class="fas fa-file-contract"></i> Теми: "Терміновий платіж", "Судова повістка".</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+                <hr class="divider">
+
+                <h2>⚠️ Чому це небезпечно?</h2>
+                <div class="danger-box">
+                    <p>
+                        Ключова небезпека: атака спрямована не на ваші емоції (страх/жадібність), а на ваші <strong>робочі процеси</strong>.
+                    </p>
+                    <div class="process-example">
+                        <i class="fas fa-tasks"></i>
+                        <span>"Оплати цей рахунок терміново, підрядник чекає" — це звучить як звичайна робоча задача, а не як атака.</span>
+                    </div>
+                </div>
+
+                <h2>🛡️ Професійний захист</h2>
+                <p>Інтуїція тут не допоможе. Потрібні чіткі процедури.</p>
+                
+                <div class="defense-grid">
+                    <div class="def-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span><strong>Перевірка каналом:</strong> Отримали дивний лист від директора? Зателефонуйте йому.</span>
+                    </div>
+                    <div class="def-item">
+                        <i class="fas fa-file-signature"></i>
+                        <span><strong>Регламент:</strong> Жодних платежів за "терміновим" листом без дублювання в CRM.</span>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Головний висновок</h3>
+                    <p>
+                        Цільовий фішинг атакує не людину, а <strong>бізнес-процес</strong>. <br>
+                        Чим більш формалізовані ваші робочі процеси, тим менш ефективною стає атака.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M2_2_T2.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

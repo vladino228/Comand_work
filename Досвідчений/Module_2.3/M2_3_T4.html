@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Аудит пристроїв</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_3_T4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <a href="M2_3_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Безпека роутера</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="M2_3_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Сегментація мережі</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="M2_3_T3.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">3.</span> VPN: Міфи та реальність</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">4.</span> Аудит пристроїв</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.3 • ТЕМА 4</span>
+                <h1>Поглиблений аудит дозволів та безпека пристроїв</h1>
+
+                <p class="intro-text">
+                    Ваш смартфон і ноутбук — це ключі від усього вашого цифрового життя. 
+                    Але чи знаєте ви, хто ще має доступ до цих ключів?
+                </p>
+
+                <div class="permissions-visual">
+                    <h3>📱 Мобільна загроза: зайві права</h3>
+                    <p>Ліхтарик, який просить доступ до контактів? Калькулятор, якому потрібна геолокація? Це червоні прапорці.</p>
+                    
+                    <div class="app-mockup">
+                        <div class="app-row">
+                            <div class="perm-info">
+                                <i class="fas fa-microphone"></i> Мікрофон
+                                <span class="app-name">У "Flashlight Pro"</span>
+                            </div>
+                            <div class="toggle active"></div>
+                        </div>
+                        <div class="app-row">
+                            <div class="perm-info">
+                                <i class="fas fa-map-marker-alt"></i> Геолокація
+                                <span class="app-name">У "Funny Cats Wallpaper"</span>
+                            </div>
+                            <div class="toggle active"></div>
+                        </div>
+                        <div class="app-row">
+                            <div class="perm-info">
+                                <i class="fas fa-camera"></i> Камера
+                                <span class="app-name">У "Weather App"</span>
+                            </div>
+                            <div class="toggle"></div>
+                        </div>
+                    </div>
+                    <p class="caption">Регулярно перевіряйте "Дозволи програм" у налаштуваннях.</p>
+                </div>
+
+                <hr class="divider">
+
+                <h2>🕵️ Процедура аудиту</h2>
+                <div class="audit-grid">
+                    
+                    <div class="audit-card">
+                        <div class="ac-header"><i class="fas fa-mobile-alt"></i> Смартфони</div>
+                        <ul class="ac-list">
+                            <li><strong>Дозволи:</strong> Заберіть доступ до камери/мікрофона у програм, яким це не треба.</li>
+                            <li><strong>Фон:</strong> Які програми працюють, коли ви спите? Вимкніть фонову активність.</li>
+                            <li><strong>Адміни:</strong> Перевірте розділ "Адміністратори пристрою". Там не має бути зайвих програм.</li>
+                        </ul>
+                    </div>
+
+                    <div class="audit-card">
+                        <div class="ac-header"><i class="fas fa-laptop"></i> Комп'ютери</div>
+                        <ul class="ac-list">
+                            <li><strong>Оновлення:</strong> OS та браузер мають оновлюватися автоматично.</li>
+                            <li><strong>Софт:</strong> Видаліть програми, які ви не відкривали більше 3 місяців.</li>
+                            <li><strong>Права:</strong> Працюйте під звичайним користувачем, а не під "Адміністратором" (Least Privilege).</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Висновок профі</h3>
+                    <p>
+                        Безпека — це не "встановив і забув". 
+                        Це регулярна гігієна: <strong>мінімізація прав</strong> доступу для кожної програми на вашому пристрої.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="../Module_2.4/M2_4_T1.html" class="next-button">
+                        ПЕРЕЙТИ ДО НАСТУПНОГО МОДУЛЯ ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

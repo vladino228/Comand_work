@@ -1,0 +1,341 @@
+/* === БАЗОВІ НАЛАШТУВАННЯ === */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0d0d15;
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* === ШАПКА === */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: #1a1a2e;
+    border-bottom: 1px solid #2a2a4e;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: #e0e0e0;
+}
+
+.nav-link:hover {
+    color: #00bcd4;
+}
+
+.profile-btn-header {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* === ОСНОВНИЙ КОНТЕНТ === */
+main {
+    padding-top: 110px;
+    padding-bottom: 50px;
+}
+
+.task-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.task-header h2 {
+    color: #fff;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.task-header p {
+    color: #aaa;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* === ПАНЕЛЬ СТАТУСУ === */
+.status-dashboard {
+    background: #161625;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #2a2a4e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.scan-status {
+    font-family: 'Courier Prime', monospace;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.text-danger {
+    color: #ff4757;
+}
+
+.text-success {
+    color: #2ecc71;
+}
+
+.blink-text {
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.privacy-meter {
+    width: 50%;
+    text-align: right;
+}
+
+.privacy-meter span {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.progress-track {
+    height: 10px;
+    background: #333;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #2ecc71;
+    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* === КАРТКИ ДАНИХ === */
+.data-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.data-card {
+    background: #1a1a2e;
+    border: 1px solid #ff4757;
+    /* Червона рамка за замовчуванням */
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.data-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 71, 87, 0.2);
+}
+
+/* Стиль для виправленої картки */
+.data-card.fixed {
+    border-color: #2ecc71;
+    opacity: 0.6;
+    background: #111;
+    pointer-events: none;
+}
+
+.data-card.fixed .action-btn {
+    background: #2ecc71;
+    color: #000;
+    content: "Очищено";
+}
+
+.card-icon {
+    font-size: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 50%;
+}
+
+.card-info {
+    flex: 1;
+}
+
+.card-info h3 {
+    margin: 0 0 5px 0;
+    color: #fff;
+    font-size: 18px;
+}
+
+.leak-details {
+    margin: 0 0 10px 0;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.risk-level {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 0;
+    font-family: 'Courier Prime', monospace;
+}
+
+.action-btn {
+    background: #ff4757;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.3s;
+    min-width: 150px;
+}
+
+.action-btn:hover {
+    background: #ff6b81;
+    box-shadow: 0 0 10px rgba(255, 71, 87, 0.4);
+}
+
+/* === УСПІХ І МОДАЛЬНЕ ВІКНО === */
+
+/* !!! ВИПРАВЛЕННЯ: Додано !important, щоб перекрити display: flex у #success-screen !!! */
+.hidden {
+    display: none !important;
+}
+
+#success-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(13, 13, 21, 0.95);
+    z-index: 2000;
+    display: flex; /* Це значення працюватиме, коли клас .hidden буде видалено */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.success-content {
+    background: #1a1a2e;
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #00bcd4;
+    max-width: 500px;
+}
+
+.ghost-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #00bcd4;
+    color: #1a1a2e;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+    .data-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .action-btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .status-dashboard {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .privacy-meter {
+        width: 100%;
+        text-align: center;
+    }
+}   

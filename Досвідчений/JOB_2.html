@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 2: Аналітик заголовків</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Courier+Prime&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="JOB_2.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <a href="../level.html" class="nav-link">Курси</a> 
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="task-card">
+                
+                <div class="task-header">
+                    <h2>🕵️‍♂️ Завдання 2: Аналітик заголовків</h2>
+                    <p class="task-desc">
+                        Листи генеруються випадковим чином. Твоя ціль: порівняти те, що ти бачиш, із технічними заголовками. 
+                        Знайди різницю між полем <b>From</b> та <b>Return-Path</b>.
+                    </p>
+                </div>
+
+                <div class="workspace">
+                    
+                    <div class="email-client">
+                        <div class="email-header">
+                            <div class="email-row">
+                                <span class="label">Від:</span> 
+                                <span id="display-from" class="sender-name">Завантаження...</span>
+                            </div>
+                            <div class="email-row">
+                                <span class="label">Тема:</span> 
+                                <strong id="display-subject">Завантаження...</strong>
+                            </div>
+                            <div class="email-date" id="display-date">Сьогодні, 10:42</div>
+                        </div>
+
+                        <div class="email-body" id="display-body">
+                            </div>
+
+                        <div class="tools-bar">
+                            <button class="tool-btn" onclick="toggleHeaders()">📄 Показати технічні заголовки</button>
+                        </div>
+                    </div>
+
+                    <div class="headers-panel" id="headers-view">
+                        <h3>Службові заголовки (Source)</h3>
+                        <div class="code-block" id="headers-code"></div>
+                        
+                        <p class="hint-text">💡 Шукай рядки <b>From:</b> та <b>Return-Path:</b>. Чи збігаються домени після @?</p>
+                    </div>
+
+                    <div class="decision-block">
+                        <h3>Який ваш вердикт?</h3>
+                        <div class="buttons-row">
+                            <button class="choice-btn legit" onclick="checkResult(true)">✅ Це безпечний лист</button>
+                            <button class="choice-btn phishing" onclick="checkResult(false)">🚨 Це ФІШИНГ!</button>
+                        </div>
+                    </div>
+
+                    <div id="result-message" class="result-box"></div>
+                    
+                    <div class="controls-area hidden" id="controls-area">
+                        <button onclick="initGame()" class="retry-btn">🔄 Спробувати інший лист</button>
+                        <a href="Досвідчений_1.html" class="cta-button" id="finish-btn">Завершити завдання</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="JOB_2.js"></script>
+</body>
+</html>

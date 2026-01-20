@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Правило 3-2-1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_5_T2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <a href="M2_5_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Резервне копіювання</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">2.</span> Правило 3-2-1</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M2_5_T3.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">3.</span> Ransomware</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="M2_5_T4.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Автоматизація</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.5 • ТЕМА 2</span>
+                <h1>Правило 3-2-1: перевірена модель</h1>
+
+                <p class="intro-text">
+                    Це класична формула виживання даних. Вона захищає від усього: від випадкового видалення до пожежі в офісі.
+                </p>
+
+                
+                <div class="rule-grid">
+                    
+                    <div class="rule-card">
+                        <div class="big-num">3</div>
+                        <h3>Екземпляри</h3>
+                        <p>У вас має бути <strong>три копії</strong> даних. Одна основна (з якою працюєте) і дві резервні.</p>
+                    </div>
+
+                    <div class="rule-card">
+                        <div class="big-num">2</div>
+                        <h3>Носії</h3>
+                        <p>Зберігайте копії на <strong>двох різних типах</strong> носіїв. Наприклад: Жорсткий диск + Флешка (або NAS).</p>
+                    </div>
+
+                    <div class="rule-card highlight">
+                        <div class="big-num">1</div>
+                        <h3>Офлайн/Офсайт</h3>
+                        <p><strong>Одна копія</strong> повинна бути за межами дому/офісу (Хмара) або фізично відключена (Офлайн).</p>
+                    </div>
+
+                </div>
+
+                <hr class="divider">
+
+                <h2>🛠️ Реалізація на практиці</h2>
+                <div class="scenario-box">
+                    <div class="step">
+                        <i class="fas fa-laptop"></i> <strong>Оригінал:</strong> Ваш робочий ноутбук.
+                    </div>
+                    <div class="arrow">⬇ Копія 1 (Швидка)</div>
+                    <div class="step">
+                        <i class="fas fa-hdd"></i> <strong>Локально:</strong> Зовнішній диск або NAS (для швидкого відновлення).
+                    </div>
+                    <div class="arrow">⬇ Копія 2 (Надійна)</div>
+                    <div class="step">
+                        <i class="fas fa-cloud"></i> <strong>Хмара:</strong> Google Drive / AWS S3 (захист від крадіжки/пожежі).
+                    </div>
+                </div>
+
+                <div class="test-warning">
+                    <div class="tw-icon"><i class="fas fa-vial"></i></div>
+                    <div class="tw-content">
+                        <h3>Бекап Шредінгера</h3>
+                        <p>
+                            Бекап існує лише тоді, коли ви спробували з нього відновитися. 
+                            <strong>Регулярно (раз на квартал) робіть тестове відновлення</strong> випадкового файлу, щоб переконатися, що архів не пошкоджений.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Висновок профі</h3>
+                    <p>
+                        Одна копія — це нуль копій. Дві копії — це одна. <br>
+                        Тільки правило 3-2-1 дає реальну гарантію збереження даних.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M2_5_T3.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

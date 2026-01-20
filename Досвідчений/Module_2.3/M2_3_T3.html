@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - VPN: Міфи та Реальність</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_3_T3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <a href="M2_3_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Безпека роутера</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="M2_3_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Сегментація мережі</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">3.</span> VPN: Міфи та реальність</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M2_3_T4.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">4.</span> Аудит пристроїв</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.3 • ТЕМА 3</span>
+                <h1>VPN: реальні сценарії та типові помилки</h1>
+
+                <p class="intro-text">
+                    Маркетологи обіцяють "повну анонімність", але для профі VPN — це лише інструмент зі своїми обмеженнями. 
+                    Давайте розберемося, як це працює насправді.
+                </p>
+
+                <div class="tunnel-visual">
+                    <div class="visual-row">
+                        <div class="label">Без VPN</div>
+                        <div class="path unsafe">
+                            <i class="fas fa-laptop"></i>
+                            <span class="stream">ВІДКРИТІ ДАНІ</span>
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <div class="result danger">Хакер у кафе бачить усе</div>
+                    </div>
+
+                    <div class="visual-row">
+                        <div class="label">З VPN</div>
+                        <div class="path safe">
+                            <i class="fas fa-laptop"></i>
+                            <span class="tunnel">🔒 ЗАШИФРОВАНИЙ ТУНЕЛЬ 🔒</span>
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <div class="result success">Хакер бачить лише "шум"</div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <h2>🤔 Міфи проти Реальності</h2>
+                <div class="myths-grid">
+                    
+                    <div class="myth-card">
+                        <div class="mc-header false"><i class="fas fa-times"></i> Міф: "Я повністю анонімний"</div>
+                        <div class="mc-body">
+                            <p><strong>Реальність:</strong> Ви просто перенесли довіру з вашого інтернет-провайдера на VPN-провайдера. VPN-сервіс бачить, куди ви ходите.</p>
+                        </div>
+                    </div>
+
+                    <div class="myth-card">
+                        <div class="mc-header false"><i class="fas fa-times"></i> Міф: "Це захист від вірусів"</div>
+                        <div class="mc-body">
+                            <p><strong>Реальність:</strong> VPN лише шифрує трубу. Якщо ви завантажите вірус через цю трубу, VPN його не зупинить. Він також не захищає від фішингу.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <h2>⚠️ Пастка безкоштовних VPN</h2>
+                <div class="warning-box">
+                    <div class="wb-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <div class="wb-content">
+                        <h3>Якщо ви не платите за товар, то товар — це ви.</h3>
+                        <p>Підтримка серверів коштує дорого. Безкоштовні VPN часто заробляють тим, що:</p>
+                        <ul>
+                            <li>Продають вашу історію відвідувань рекламодавцям.</li>
+                            <li>Вбудовують рекламу або трекери.</li>
+                            <li>Використовують ваш канал інтернету для інших користувачів (як у деяких p2p VPN).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Висновок профі</h3>
+                    <p>
+                        VPN 
+
+[Image of Network VPN tunnel diagram]
+ — це інструмент для безпечного доступу в недовіреній мережі (кафе, готель), 
+                        але це <strong>не панацея</strong> від усіх загроз.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M2_3_T4.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

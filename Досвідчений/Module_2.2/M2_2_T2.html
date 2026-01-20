@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Аналіз заголовків</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_2_T2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <a href="M2_2_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Spear Phishing</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">2.</span> Аналіз заголовків (Headers)</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M2_2_T3.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">3.</span> Vishing та Діпфейки</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="M2_2_T4.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Doxing (Деанонімізація)</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.2 • ТЕМА 2</span>
+                <h1>Аналіз заголовків: як побачити справжнього відправника</h1>
+
+                <p class="intro-text">
+                    Коли фішинговий лист виглядає ідеально, текст бреше. 
+                    Єдиним джерелом правди залишаються <strong>технічні заголовки (Headers)</strong>.
+                </p>
+
+                <div class="headers-comparison">
+                    <div class="visible-part">
+                        <h3>👁️ Що бачите ви</h3>
+                        <div class="fake-ui">
+                            <div class="ui-row"><strong>Від:</strong> <span class="trusted">CEO (boss@company.com)</span></div>
+                            <div class="ui-row"><strong>Тема:</strong> Терміново!</div>
+                        </div>
+                    </div>
+                    <div class="hidden-part">
+                        <h3>🕵️ Що в заголовках</h3>
+                        <div class="code-ui">
+                            <div class="code-line">From: "CEO" &lt;boss@company.com&gt;</div>
+                            <div class="code-line danger">Return-Path: &lt;hacker@evil-site.net&gt;</div>
+                            <div class="code-line danger">Received: from evil-site.net ([192.168.X.X])</div>
+                            <div class="code-line">Authentication-Results: <span class="fail">SPF=fail</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <h2>🛡️ Три кити перевірки (SPF, DKIM, DMARC)</h2>
+                <p>Це механізми, які дозволяють поштовому серверу зрозуміти, чи лист справжній.</p>
+
+                <div class="protocols-grid">
+                    
+                    <div class="proto-card spf">
+                        <div class="pc-header">SPF</div>
+                        <div class="pc-body">
+                            <i class="fas fa-id-badge"></i>
+                            <strong>Авторизація</strong>
+                            <p>Чи має право цей сервер надсилати листи від імені домену?</p>
+                        </div>
+                    </div>
+
+                    <div class="proto-card dkim">
+                        <div class="pc-header">DKIM</div>
+                        <div class="pc-body">
+                            <i class="fas fa-file-signature"></i>
+                            <strong>Цілісність</strong>
+                            <p>Цифровий підпис. Чи не змінювали лист по дорозі?</p>
+                        </div>
+                    </div>
+
+                    <div class="proto-card dmarc">
+                        <div class="pc-header">DMARC</div>
+                        <div class="pc-body">
+                            <i class="fas fa-traffic-light"></i>
+                            <strong>Політика</strong>
+                            <p>Що робити з листом, якщо SPF або DKIM провалилися (в спам чи відхилити)?</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <h2>🔍 На що дивитися професіоналу?</h2>
+                <div class="checklist-box">
+                    <ul class="check-list">
+                        <li>
+                            <i class="fas fa-exclamation-circle"></i>
+                            <span><strong>Return-Path vs From:</strong> Якщо в полі "Від" стоїть <code>google.com</code>, а в "Return-Path" якась абракадабра — це фішинг.</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-reply"></i>
+                            <span><strong>Reply-To:</strong> Ви пишете директору, а відповідь летить на <code>super-hacker@gmail.com</code>.</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times-circle"></i>
+                            <span><strong>Authentication-Results:</strong> Шукайте слова <code>softfail</code> або <code>fail</code>.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Головний висновок</h3>
+                    <p>
+                        Аналіз заголовків переводить виявлення фішингу з площини "здається підозрілим" 
+                        у площину <strong>перевірених технічних фактів</strong>.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M2_2_T3.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

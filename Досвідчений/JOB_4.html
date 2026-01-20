@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 4: Привид</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Courier+Prime&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="JOB_4.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <a href="../level.html" class="nav-link">Курси</a> 
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            
+            <div class="task-header">
+                <h2>👻 Завдання 4: Привид</h2>
+                <p>Ми запустили сканування твого цифрового сліду. <br>Система знайшла випадкові вразливості з нашої бази даних. <br>Твоя мета: <strong>Очистити список загроз.</strong></p>
+            </div>
+
+            <div class="status-dashboard">
+                <div class="scan-status">
+                    Статус: <span class="blink-text text-danger" id="status-text">СКАНУВАННЯ ЗАВЕРШЕНО</span>
+                </div>
+                <div class="privacy-meter">
+                    <span>Рівень анонімності: <strong id="score-val">0%</strong></span>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progress-bar"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="data-list" id="threats-container">
+                </div>
+
+            <div id="success-screen" class="hidden">
+                <div class="success-content">
+                    <div class="ghost-icon">👻</div>
+                    <h2>Ти - Привид!</h2>
+                    <p>Твій цифровий слід мінімізовано. Хакерам буде вкрай важко знайти інформацію про тебе у відкритих джерелах.</p>
+                    <div class="controls-area">
+                        <button onclick="location.reload()" class="cta-button" style="background: transparent; border: 1px solid #00bcd4; color: #00bcd4; margin-right: 10px;">🔄 Нове сканування</button>
+                        <a href="Досвідчений_1.html" class="cta-button">Завершити місію</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="JOB_4.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Безпека роутера</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_3_T1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">1.</span> Безпека роутера</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M2_3_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Сегментація мережі</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="M2_3_T3.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">3.</span> VPN: Міфи та реальність</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+                <a href="M2_3_T4.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Аудит пристроїв</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.3 • ТЕМА 1</span>
+                <h1>Безпека роутера: чому це критично</h1>
+
+                <p class="intro-text">
+                    Роутер — це не просто "коробочка для інтернету". Це <strong>цифрова брама</strong> вашого дому чи офісу. 
+                    Хто контролює роутер — той контролює весь трафік.
+                </p>
+
+                <div class="router-visual">
+                    <div class="router-icon">
+                        <i class="fas fa-wifi"></i>
+                        <span>ROUTER</span>
+                    </div>
+                    <div class="threats-list">
+                        <div class="threat-item">
+                            <i class="fas fa-eye"></i> Перехоплення трафіку
+                        </div>
+                        <div class="threat-item">
+                            <i class="fas fa-random"></i> Підміна DNS (Фішинг)
+                        </div>
+                        <div class="threat-item">
+                            <i class="fas fa-network-wired"></i> Lateral Movement (Доступ до ПК)
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <h2>⚠️ Типові помилки конфігурації</h2>
+                
+                <div class="errors-grid">
+                    
+                    <div class="error-card">
+                        <div class="ec-header">
+                            <i class="fas fa-key"></i> Пароль адміністратора
+                        </div>
+                        <div class="ec-body">
+                            <p>Багато хто змінює пароль від Wi-Fi, але залишає вхід у налаштування роутера як <code>admin / admin</code>. Це відкриті двері для хакера.</p>
+                        </div>
+                    </div>
+
+                    <div class="error-card">
+                        <div class="ec-header">
+                            <i class="fas fa-sync-alt"></i> Застаріла прошивка
+                        </div>
+                        <div class="ec-body">
+                            <p>Уразливості в роутерах знаходять постійно. Без оновлень (Firmware Update) ваш роутер залишається "дірявим" роками.</p>
+                        </div>
+                    </div>
+
+                    <div class="error-card">
+                        <div class="ec-header">
+                            <i class="fas fa-door-open"></i> Зайві сервіси
+                        </div>
+                        <div class="ec-body">
+                            <p>Увімкнений <strong>WPS</strong> (вхід по кнопці/PIN) або віддалене керування (Remote Management) — це подарунок для зловмисника.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <h2>🛡️ Професійний чекліст захисту</h2>
+                <div class="checklist-box">
+                    <ul class="check-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Пароль адміністратора</strong>
+                                <span>Встановіть унікальний, довгий пароль для входу в адмін-панель (не Wi-Fi пароль, а саме адмін!).</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Оновлення (Firmware)</strong>
+                                <span>Перевірте на сайті виробника останню версію прошивки та встановіть її.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Вимкніть зайве</strong>
+                                <span>Вимкніть WPS та UPnP, якщо не використовуєте їх свідомо.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Шифрування</strong>
+                                <span>Використовуйте тільки WPA2 або WPA3. Забудьте про WEP.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Висновок профі</h3>
+                    <p>
+                        Роутер — це повноцінний сервер. 
+
+[Image of Server rack]
+
+                        Його безпека повинна розглядатися на тому ж рівні, 
+                        що й безпека вашого банківського акаунту.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M2_3_T2.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

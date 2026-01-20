@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Ransomware</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_5_T3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <a href="M2_5_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Резервне копіювання</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="M2_5_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Правило 3-2-1</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">3.</span> Ransomware</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M2_5_T4.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">4.</span> Автоматизація</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.5 • ТЕМА 3</span>
+                <h1>Ransomware: чому відновлення важливіше</h1>
+
+                <p class="intro-text">
+                    Антивірус може пропустити нову загрозу. Але якщо у вас є бекап, навіть найстрашніший вірус стає просто неприємністю, а не катастрофою.
+                </p>
+
+                <div class="ransom-screen">
+                    <div class="rs-header">
+                        <i class="fas fa-lock"></i> SYSTEM LOCKED
+                    </div>
+                    <div class="rs-body">
+                        <h2>ВАШІ ФАЙЛИ ЗАШИФРОВАНО!</h2>
+                        <p>Щоб відновити доступ до фото, документів та баз даних, надішліть 0.5 BTC на вказаний гаманець.</p>
+                        <div class="timer">Залишилось часу: 23:59:59</div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <h2>🕵️ Еволюція атаки: Подвійний шантаж</h2>
+                <p>Сучасні зловмисники не просто блокують комп'ютер. Вони діють хитріше.</p>
+
+                <div class="attack-grid">
+                    <div class="attack-card">
+                        <div class="ac-icon"><i class="fas fa-key"></i></div>
+                        <h3>1. Шифрування</h3>
+                        <p>Роблять ваші файли нечитабельними. Ви не можете працювати.</p>
+                    </div>
+                    <div class="attack-card danger">
+                        <div class="ac-icon"><i class="fas fa-upload"></i></div>
+                        <h3>2. Викрадення (Exfiltration)</h3>
+                        <p>Перед шифруванням вони крадуть дані, щоб шантажувати вас їх публікацією.</p>
+                    </div>
+                </div>
+
+                <h2>🛑 Чому не можна платити?</h2>
+                <div class="dont-pay-box">
+                    <ul>
+                        <li><i class="fas fa-times-circle"></i> <strong>Немає гарантій:</strong> Хакери можуть взяти гроші і не надіслати ключ.</li>
+                        <li><i class="fas fa-times-circle"></i> <strong>Повторна атака:</strong> Якщо ви заплатили раз, ви потрапляєте в список "платоспроможних жертв".</li>
+                        <li><i class="fas fa-times-circle"></i> <strong>Фінансування:</strong> Ваші гроші підуть на розробку ще сильніших вірусів.</li>
+                    </ul>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Висновок профі</h3>
+                    <p>
+                        Єдиний надійний захист від Ransomware — це <strong>чистий, ізольований бекап</strong>. 
+                        Відновлення системи з нуля — це надійніше і дешевше, ніж переговори зі злочинцями.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M2_5_T4.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

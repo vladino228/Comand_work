@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 1: Майстер сховищ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="JOB_1.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../level.html">Курси</a> 
+                    <a href="../team.html">Про нас</a> 
+                </nav>
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="task-card">
+                <div class="task-header">
+                    <h2>🔐 Завдання 1: Майстер сховищ</h2>
+                    <p class="task-desc">Ваша місія: Створити неприступний цифровий сейф. Ви маєте встановити віртуальний менеджер паролів та придумати Майстер-пароль, який захистить усі інші дані.</p>
+                </div>
+
+                <div class="simulation-area">
+                    
+                    <div class="step active" id="step-1">
+                        <h3>Крок 1: Оберіть інструмент</h3>
+                        <p>Оберіть надійний менеджер паролів для встановлення:</p>
+                        <div class="software-options">
+                            <div class="option" onclick="selectSoftware(this)">
+                                <span class="icon">🛡️</span>
+                                <h4>Bitwarden</h4>
+                                <p>Відкритий код, безкоштовно</p>
+                            </div>
+                            <div class="option" onclick="selectSoftware(this)">
+                                <span class="icon">1️⃣</span>
+                                <h4>1Password</h4>
+                                <p>Зручний інтерфейс, платний</p>
+                            </div>
+                        </div>
+                        <button class="cta-button disabled" id="btn-step-1" onclick="nextStep(2)">Встановити</button>
+                    </div>
+
+                    <div class="step" id="step-2">
+                        <h3>Крок 2: Створення Майстер-пароля</h3>
+                        <p>Це єдиний пароль, який вам треба запам'ятати. Він має бути довгим та унікальним.</p>
+                        <div class="input-group">
+                            <label>Введіть новий Майстер-пароль:</label>
+                            <input type="text" id="master-password" placeholder="Наприклад: Red-Horse-Battery-Staple-2026" autocomplete="off">
+                            <div class="password-meter">
+                                <div class="meter-bar" id="meter-bar"></div>
+                            </div>
+                            <p id="password-feedback">Пароль занадто короткий</p>
+                        </div>
+                        <button class="cta-button disabled" id="btn-step-2" onclick="nextStep(3)">Створити сховище</button>
+                    </div>
+
+                    <div class="step" id="step-3">
+                        <h3>Крок 3: Збереження першого запису</h3>
+                        <p>Сховище створено! Тепер додамо дані від вашої пошти.</p>
+                        <div class="fake-browser-form">
+                            <div class="form-row">
+                                <label>URL:</label>
+                                <input type="text" value="google.com" disabled>
+                            </div>
+                            <div class="form-row">
+                                <label>Логін:</label>
+                                <input type="text" value="user@cyberlingo.com" disabled>
+                            </div>
+                            <div class="form-row">
+                                <label>Пароль:</label>
+                                <input type="password" value="SimplePass123" disabled>
+                            </div>
+                            <button class="save-btn" onclick="finishTask()">💾 Зберегти у Менеджер паролів</button>
+                        </div>
+                    </div>
+
+                    <div class="step" id="step-final">
+                        <div class="success-animation">🎉</div>
+                        <h3>Місія виконана!</h3>
+                        <p>Ви успішно налаштували менеджер паролів. Тепер ваші дані зашифровані.</p>
+                        <a href="Досвідчений_1.html" class="cta-button">Повернутися до курсу</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="JOB_1.js"></script>
+</body>
+</html>

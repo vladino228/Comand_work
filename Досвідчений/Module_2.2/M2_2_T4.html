@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Doxing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_2_T4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <a href="M2_2_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Spear Phishing</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="M2_2_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Аналіз заголовків</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <a href="M2_2_T3.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">3.</span> Vishing та Діпфейки</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">4.</span> Doxing (Деанонімізація)</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.2 • ТЕМА 4</span>
+                <h1>Doxing: як зловмисники збирають профіль жертви</h1>
+
+                <p class="intro-text">
+                    Doxing — це збір, кореляція та використання персональної інформації. 
+                    Це не злам коду, це злам вашої <strong>приватності</strong> для підготовки точкової атаки.
+                </p>
+
+                <div class="doxing-visual">
+                    <div class="center-target">
+                        <i class="fas fa-user-secret"></i>
+                        <span>ПРОФІЛЬ</span>
+                    </div>
+                    
+                    <div class="data-fragment d1">
+                        <i class="fab fa-instagram"></i> Фото
+                    </div>
+                    <div class="data-fragment d2">
+                        <i class="fas fa-map-marker-alt"></i> Адреса
+                    </div>
+                    <div class="data-fragment d3">
+                        <i class="fas fa-database"></i> Пароль
+                    </div>
+                    <div class="data-fragment d4">
+                        <i class="fas fa-briefcase"></i> Робота
+                    </div>
+                </div>
+
+                <p style="text-align: center; color: #bbb; margin-bottom: 40px;">
+                    <em>Окремі фрагменти здаються незначними, але разом вони формують повну картину.</em>
+                </p>
+
+                <h2>🕵️ Звідки беруть дані?</h2>
+                <div class="sources-grid">
+                    
+                    <div class="source-card">
+                        <div class="sc-icon"><i class="fas fa-globe"></i></div>
+                        <h3>Соцмережі</h3>
+                        <p>Старі акаунти, форуми, коментарі 10-річної давнини.</p>
+                    </div>
+
+                    <div class="source-card">
+                        <div class="sc-icon"><i class="fas fa-file-code"></i></div>
+                        <h3>Метадані</h3>
+                        <p>Інформація всередині фото та документів (GPS, модель камери, автор).</p>
+                    </div>
+
+                    <div class="source-card">
+                        <div class="sc-icon"><i class="fas fa-server"></i></div>
+                        <h3>Витоки (Leaks)</h3>
+                        <p>Бази даних паролів та пошти, які потрапили в Dark Web.</p>
+                    </div>
+
+                </div>
+
+                <hr class="divider">
+
+                <h2>🛡️ Протидія (Аудит сліду)</h2>
+                <div class="audit-list">
+                    <div class="audit-item">
+                        <i class="fas fa-search"></i>
+                        <div>
+                            <strong>Погугліть себе</strong>
+                            <span>Знайдіть старі форуми та видаліть акаунти.</span>
+                        </div>
+                    </div>
+                    <div class="audit-item">
+                        <i class="fas fa-user-shield"></i>
+                        <div>
+                            <strong>Поділ ідентичностей</strong>
+                            <span>Робоча пошта — для роботи. Особиста — для друзів. Одноразова — для реєстрацій.</span>
+                        </div>
+                    </div>
+                    <div class="audit-item">
+                        <i class="fas fa-share-alt-square"></i>
+                        <div>
+                            <strong>Контроль публічності</strong>
+                            <span>Закрийте профілі в Instagram та Facebook від сторонніх.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Висновок профі</h3>
+                    <p>
+                        Doxing — це атака на контекст. <br>
+                        Чим менше про вас відомо публічно, тим важче створити переконливий сценарій обману.
+                    </p>
+                </div>
+
+
+                <div class="bottom-nav">
+                    <a href="../Module_2.3/M2_3_T1.html" class="next-button">
+                        ПЕРЕЙТИ ДО НАСТУПНОГО МОДУЛЯ ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

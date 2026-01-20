@@ -3,6 +3,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     font-family: 'Montserrat', sans-serif;
@@ -11,7 +15,6 @@ body {
     overflow-x: hidden;
 }
 
-/* !!! ПРИБИРАЄМО ПІДКРЕСЛЕННЯ ПОСИЛАНЬ !!! */
 a {
     text-decoration: none;
     color: inherit;
@@ -24,21 +27,19 @@ a {
     padding: 0 20px;
 }
 
-/* === ШАПКА (ВИПРАВЛЕНА) === */
-/* Старий селектор header можна ігнорувати, головне fixed-header */
+/* === ШАПКА === */
 .fixed-header {
     position: fixed;
     top: 0;
     left: 0;
-    width: 100%;       /* БУЛО 760% -> ВИПРАВИВ НА 100% */
-    height: 80px;      /* БУЛО 30px -> ВИПРАВИВ НА 80px */
-    background-color: #1a1a2e; /* Суцільний колір */
+    width: 100%;
+    height: 80px;
+    background-color: #1a1a2e;
     border-bottom: 1px solid #2a2a4e;
     z-index: 1000;
     display: flex;
     align-items: center;
     box-shadow: 0 4px 20px rgba(0,0,0,0.2);
-    padding: 0;
 }
 
 .header-container {
@@ -56,18 +57,13 @@ a {
     font-size: 24px;
     font-weight: 700;
     color: #ffffff;
+    letter-spacing: 1px;
 }
 
 .header-right {
     display: flex;
     align-items: center;
     gap: 30px;
-}
-
-/* Навігація */
-nav {
-    display: flex;
-    align-items: center;
 }
 
 .top-nav a {
@@ -88,11 +84,11 @@ nav {
     font-weight: 600;
     font-size: 14px;
     border: 1px solid rgba(255,255,255,0.2);
-    transition: 0.3s;
     display: flex;
     align-items: center;
     gap: 8px;
     color: #fff;
+    transition: 0.3s;
 }
 
 .profile-btn-header:hover {
@@ -103,9 +99,8 @@ nav {
 }
 
 /* === ОСНОВНИЙ КОНТЕНТ === */
-/* Додаємо відступ зверху, щоб контент не ліз під шапку */
 main {
-    padding-top: 100px; 
+    padding-top: 100px;
     min-height: 100vh;
 }
 
@@ -115,8 +110,9 @@ main {
     padding: 60px 20px;
     background-color: #161625;
     border-radius: 15px;
-    margin-top: 20px; /* Відступ від верхнього padding main */
-    margin-bottom: 40px;
+    margin: 20px 0 40px 0;
+    border: 1px solid #2a2a4e;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
 }
 
 .intro-banner h1 {
@@ -132,6 +128,7 @@ main {
     line-height: 1.6;
     max-width: 700px;
     margin: 0 auto 30px auto;
+    color: #c0c0c0;
 }
 
 .cta-button {
@@ -143,6 +140,8 @@ main {
     font-size: 18px;
     font-weight: 700;
     transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+    cursor: pointer;
 }
 
 .cta-button:hover {
@@ -150,11 +149,7 @@ main {
     box-shadow: 0 10px 20px rgba(0, 188, 212, 0.3);
 }
 
-/* === ПРОГРАМА (АКОРДЕОН) === */
-.syllabus-section {
-    padding-bottom: 60px;
-}
-
+/* === АКОРДЕОН === */
 .syllabus-section h2 {
     font-size: 32px;
     font-weight: 700;
@@ -174,6 +169,7 @@ main {
     border: 1px solid #2a2a4e;
     border-radius: 10px;
     overflow: hidden;
+    scroll-margin-top: 100px; 
 }
 
 .module-header {
@@ -181,7 +177,7 @@ main {
     background-color: #1a1a2e;
     border: none;
     padding: 20px 25px;
-    font-family: 'Montserrat', sans-serif;
+    font-family: inherit;
     font-size: 20px;
     font-weight: 600;
     color: #ffffff;
@@ -218,6 +214,7 @@ main {
 
 .module-item.active .module-body {
     padding: 20px 25px;
+    border-top: 1px solid #2a2a4e;
 }
 
 .module-content-list {
@@ -229,10 +226,11 @@ main {
 .module-content-list li {
     font-size: 16px;
     line-height: 1.7;
-    padding: 8px 0;
+    padding: 12px 0;
     border-bottom: 1px solid #2a2a4e;
     display: flex;
     align-items: center;
+    color: #d0d0d0;
 }
 
 .module-content-list li:last-child {
@@ -241,25 +239,69 @@ main {
 
 .topic::before {
     content: '🎓';
-    margin-right: 12px;
+    margin-right: 15px;
     font-size: 20px;
 }
 
 .task::before {
     content: '🎯';
-    margin-right: 12px;
+    margin-right: 15px;
     font-size: 20px;
-    color: #00bcd4;
 }
 
 .task {
-    color: #c0c0c0;
+    color: #e0e0e0;
     font-weight: 600;
 }
 
+/* === СТИЛІ ДЛЯ ФІНАЛЬНИХ ЗАВДАНЬ === */
+.final-tasks-section {
+    margin-top: 50px;
+}
+
+.final-title {
+    margin-bottom: 25px !important;
+}
+
+/* Специфічні стилі для карток завдань */
+.final-task-item .module-header { 
+    background-color: #2c3e50 !important; 
+    cursor: default !important; 
+    pointer-events: none; /* Вимикає клікабельність заголовка */
+}
+
+.final-task-item .module-header::after { 
+    content: none !important; /* Прибирає плюсик */
+}
+
+.final-task-item .module-body { 
+    max-height: none !important; 
+    padding: 20px 25px !important; 
+    overflow: visible !important; 
+    border-top: 1px solid #34495e;
+}
+
+.task-btn {
+    margin-top: 15px;
+    pointer-events: auto !important;
+    text-align: center;
+    width: auto;
+}
+
+/* === ПІДВАЛ === */
 footer {
     text-align: center;
     padding: 40px 0;
-    margin-top: 40px;
+    margin-top: 60px;
     border-top: 1px solid #2a2a4e;
+    color: #888;
+}
+
+@media (max-width: 768px) {
+    .header-container { padding: 0 15px; }
+    .logo-text { font-size: 20px; }
+    .header-right { gap: 15px; }
+    .top-nav a { display: none; }
+    .intro-banner h1 { font-size: 28px; }
+    .module-header { font-size: 18px; }
 }

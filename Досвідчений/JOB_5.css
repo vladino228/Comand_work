@@ -1,0 +1,122 @@
+/* === БАЗА === */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Montserrat', sans-serif; background-color: #1a1a2e; color: #e0e0e0; min-height: 100vh; }
+a { text-decoration: none; color: inherit; transition: 0.3s; }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+/* === ШАПКА === */
+.fixed-header {
+    position: fixed; top: 0; left: 0; width: 100%; height: 80px;
+    background-color: #1a1a2e; border-bottom: 1px solid #2a2a4e;
+    z-index: 1000; display: flex; align-items: center;
+}
+.header-container { width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 30px; display: flex; justify-content: space-between; align-items: center; }
+.logo-text { font-size: 24px; font-weight: 700; color: #fff; }
+.header-right { display: flex; align-items: center; gap: 20px; }
+.nav-link { font-weight: 600; color: #e0e0e0; }
+.nav-link:hover { color: #00bcd4; }
+.profile-btn-header { background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 20px; font-size: 14px; border: 1px solid rgba(255,255,255,0.2); }
+
+/* === ОСНОВНИЙ ЕКРАН === */
+main { padding-top: 110px; padding-bottom: 50px; }
+
+.task-header { text-align: center; margin-bottom: 40px; }
+.task-header h2 { color: #fff; margin-bottom: 10px; font-size: 32px; }
+.task-header p { color: #aaa; max-width: 700px; margin: 0 auto; line-height: 1.6; }
+
+/* === РОБОЧА ЗОНА === */
+.workspace {
+    display: flex; flex-direction: column; align-items: center; gap: 30px;
+    background: #161625; padding: 40px; border-radius: 15px; border: 1px solid #2a2a4e;
+}
+
+/* Джерело */
+.source-section { text-align: center; }
+.source-section h3 { color: #00bcd4; margin-bottom: 10px; }
+.computer-icon {
+    font-size: 18px; background: #2c3e50; padding: 15px 30px;
+    border-radius: 10px; display: inline-block; border: 2px solid #34495e;
+}
+.arrow-down { font-size: 24px; margin-top: 10px; color: #555; }
+
+/* Дошка стратегії (Drop Zones) */
+.strategy-board {
+    display: flex; justify-content: center; align-items: center; gap: 20px;
+    margin-bottom: 20px; width: 100%; flex-wrap: wrap;
+}
+
+.drop-zone {
+    width: 250px; height: 180px;
+    border: 2px dashed #555; border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    transition: 0.3s; position: relative;
+}
+
+.drop-zone.drag-over { border-color: #00bcd4; background: rgba(0, 188, 212, 0.1); }
+
+.zone-label { font-weight: bold; color: #fff; margin-bottom: 5px; pointer-events: none; }
+.zone-hint { font-size: 12px; color: #888; text-align: center; pointer-events: none; }
+
+.plus-sign { font-size: 30px; color: #555; font-weight: bold; }
+
+/* Інвентар (Draggables) */
+.inventory { width: 100%; border-top: 1px solid #2a2a4e; padding-top: 20px; }
+.inventory h3 { text-align: center; color: #aaa; font-size: 16px; margin-bottom: 20px; }
+
+.items-container {
+    display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; min-height: 80px;
+}
+
+.draggable-item {
+    background: #2c3e50; color: #fff; padding: 10px 20px;
+    border-radius: 8px; cursor: grab; border: 1px solid #34495e;
+    display: flex; align-items: center; gap: 10px; font-weight: 600;
+    transition: 0.2s; z-index: 10;
+}
+.draggable-item:hover { background: #34495e; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+.draggable-item:active { cursor: grabbing; }
+
+.icon { font-size: 20px; }
+
+/* Кнопка перевірки */
+.check-btn {
+    background: #00bcd4; color: #1a1a2e; padding: 15px 40px;
+    border: none; border-radius: 50px; font-weight: 700; font-size: 18px;
+    cursor: pointer; transition: 0.3s; margin-top: 10px;
+}
+.check-btn:hover { box-shadow: 0 0 20px rgba(0, 188, 212, 0.4); transform: scale(1.05); }
+
+/* === МОДАЛЬНЕ ВІКНО === */
+.hidden { display: none !important; }
+
+.modal {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8); z-index: 2000;
+    display: flex; justify-content: center; align-items: center;
+}
+
+.modal-content {
+    background: #1a1a2e; padding: 40px; border-radius: 15px; border: 2px solid #555;
+    text-align: center; max-width: 450px; animation: popUp 0.3s;
+}
+@keyframes popUp { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+.modal-icon { font-size: 50px; margin-bottom: 15px; }
+#modal-title { margin: 0 0 10px 0; font-size: 24px; color: #fff; }
+#modal-desc { color: #ccc; margin-bottom: 25px; line-height: 1.5; }
+
+.modal-btn {
+    background: #2c3e50; color: white; padding: 10px 25px;
+    border: none; border-radius: 30px; cursor: pointer; font-weight: bold;
+    transition: 0.3s;
+}
+.modal-btn:hover { background: #34495e; }
+
+.modal-btn.finish { background: #2ecc71; color: #1a1a2e; margin-left: 10px; }
+
+/* Адаптив для мобільних */
+@media (max-width: 768px) {
+    .strategy-board { flex-direction: column; }
+    .plus-sign { display: none; }
+}

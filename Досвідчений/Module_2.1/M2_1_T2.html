@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Логіка зловмисника</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_1_T2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <a href="M2_1_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Міф про абсолютну безпеку</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">2.</span> Як мислить зловмисник</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M2_1_T3.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">3.</span> Модель загроз</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="M2_1_T4.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Людський фактор</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">КУРС 2 • МОДУЛЬ 1.1 • ТЕМА 2</span>
+                <h1>Як мислить зловмисник: базові принципи атак</h1>
+
+                <p class="intro-text">
+                    Щоб ефективно захищатися, необхідно розуміти логіку ворога. 
+                    Зловмисник мислить з позиції <strong>ефективності</strong>, а не технічної елегантності.
+                </p>
+
+                <div class="attack-chain">
+                    
+                    <div class="chain-step">
+                        <div class="step-icon"><i class="fas fa-binoculars"></i></div>
+                        <div class="step-content">
+                            <h3>1. Розвідка (Reconnaissance)</h3>
+                            <p>Атака завжди починається зі збору інформації. Хакери вивчають:</p>
+                            <ul>
+                                <li><i class="fas fa-server"></i> Використовувані сервіси</li>
+                                <li><i class="fas fa-users"></i> Поведінку співробітників</li>
+                                <li><i class="fas fa-id-card"></i> Структуру доступів</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="chain-arrow"><i class="fas fa-arrow-down"></i></div>
+
+                    <div class="chain-step">
+                        <div class="step-icon"><i class="fas fa-crosshairs"></i></div>
+                        <div class="step-content">
+                            <h3>2. Вибір вектору (Найменший опір)</h3>
+                            <p>Обирається шлях, який вимагає найменше зусиль:</p>
+                            <div class="tags-container">
+                                <span class="tag danger">Фішинг</span>
+                                <span class="tag danger">Вкрадені паролі</span>
+                                <span class="tag danger">Застарілий софт</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <hr class="divider">
+
+                <div class="defense-strategy">
+                    <div class="ds-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Професійна оборона</h3>
+                    </div>
+                    <div class="ds-body">
+                        <p>
+                            Ми не чекаємо, поки нас зламають. Ми будуємо захист на <strong>передбаченні</strong>. 
+                            Головна задача — усунути очевидні слабкі місця (наприклад, слабкі паролі або відкриті порти) 
+                            раніше, ніж ними скористаються.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Головний висновок</h3>
+                    <p>
+                        Захист стає ефективним лише тоді, коли він будується з урахуванням логіки зловмисника. <br>
+                        Думайте як хакер, щоб захистити себе.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M2_1_T3.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

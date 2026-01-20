@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Блокувальники трекерів</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_4_T2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <a href="M2_4_T1.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">1.</span> Збір даних та реклама</div>
+                    <div class="progress-circle"><span>✔</span></div>
+                </a>
+
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">2.</span> Блокувальники трекерів</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M2_4_T3.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">3.</span> Цифрове прибирання</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="M2_4_T4.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Шифрування даних</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.4 • ТЕМА 2</span>
+                <h1>Блокувальники реклами та трекерів</h1>
+
+                <p class="intro-text">
+                    Це не просто про "прибрати банери". Це про те, щоб заборонити сотням скриптів 
+                    збирати дані про вашу поведінку у фоновому режимі.
+                </p>
+
+                <div class="filter-simulation">
+                    <h3>Як це працює?</h3>
+                    <div class="traffic-flow">
+                        <div class="packet bad p1"><i class="fas fa-ad"></i></div>
+                        <div class="packet good p2"><i class="fas fa-image"></i></div>
+                        <div class="packet bad p3"><i class="fas fa-eye"></i></div>
+                        <div class="packet good p4"><i class="fas fa-file-alt"></i></div>
+                        
+                        <div class="shield-wall">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>BLOCKER</span>
+                        </div>
+
+                        <div class="packet good p2-pass"><i class="fas fa-image"></i></div>
+                        <div class="packet good p4-pass"><i class="fas fa-file-alt"></i></div>
+                    </div>
+                    <p class="caption">Блокувальник перевіряє кожен запит сайту. Якщо це трекер — запит блокується ще до відправки.</p>
+                </div>
+
+                <hr class="divider">
+
+                <h2>🛡️ Два рівні захисту</h2>
+                
+                <div class="levels-grid">
+                    
+                    <div class="level-card browser-level">
+                        <div class="lc-header">
+                            <i class="fab fa-chrome"></i> Розширення (Browser)
+                        </div>
+                        <div class="lc-body">
+                            <strong>Інструмент:</strong> <span class="tool-tag">uBlock Origin</span>
+                            <p>Працює всередині браузера. Найефективніший, бо бачить код сторінки.</p>
+                            <ul>
+                                <li>✅ Блокує рекламу в YouTube.</li>
+                                <li>✅ Прибирає порожні місця від банерів.</li>
+                                <li>✅ Блокує невидимі трекери.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="level-card dns-level">
+                        <div class="lc-header">
+                            <i class="fas fa-network-wired"></i> DNS-фільтр (Network)
+                        </div>
+                        <div class="lc-body">
+                            <strong>Інструмент:</strong> <span class="tool-tag">Pi-hole / NextDNS</span>
+                            <p>Працює на рівні всієї мережі (роутера).</p>
+                            <ul>
+                                <li>✅ Блокує рекламу на Smart TV і телефонах.</li>
+                                <li>❌ Не бачить вміст HTTPS (не прибере рекламу в YouTube-додатку).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="limitations-box">
+                    <h3>⚠️ Обмеження</h3>
+                    <p>
+                        Блокувальники — це "щит", а не "плащ-невидимка". <br>
+                        Вони не приховують вашу IP-адресу (для цього потрібен VPN) і не шифрують трафік.
+                    </p>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Висновок профі</h3>
+                    <p>
+                        Використовуйте <strong>комбінований підхід</strong>: uBlock Origin у браузері для детальної чистки + DNS-фільтр для захисту "розумних" пристроїв.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M2_4_T3.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo - Резервне копіювання</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="M2_5_T1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../../level.html">Курси</a> 
+                    <a href="../../team.html">Про нас</a> 
+                </nav>
+                <a href="../../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+
+            <nav class="topic-nav">
+                
+                <div class="nav-item active">
+                    <div class="nav-text"><span class="topic-num">1.</span> Резервне копіювання</div>
+                    <div class="progress-circle active-circle"><span>Start</span></div>
+                </div>
+
+                <a href="M2_5_T2.html" class="nav-item">
+                    <div class="nav-text"><span class="topic-num">2.</span> Правило 3-2-1</div>
+                    <div class="progress-circle"><span>0%</span></div>
+                </a>
+
+                <a href="M2_5_T3.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">3.</span> Ransomware</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+                <a href="M2_5_T4.html" class="nav-item locked">
+                    <div class="nav-text"><span class="topic-num">4.</span> Автоматизація</div>
+                    <div class="progress-circle"><span>🔒</span></div>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-container fade-in">
+                
+                <span class="topic-badge">МОДУЛЬ 2.5 • ТЕМА 1</span>
+                <h1>Резервне копіювання як фундамент стійкості</h1>
+
+                <p class="intro-text">
+                    У професійній безпеці ми виходимо з припущення: <strong>інцидент рано чи пізно станеться</strong>. 
+                    Питання не в тому, чи зламають вас, а в тому, як швидко ви відновитеся.
+                </p>
+
+                <div class="timeline-box">
+                    <h3>⏳ Сценарій інциденту</h3>
+                    <div class="timeline">
+                        <div class="tl-item">
+                            <div class="tl-icon success"><i class="fas fa-check"></i></div>
+                            <div class="tl-content">
+                                <strong>Система працює</strong>
+                                <span>Регулярний бекап о 02:00</span>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-icon danger"><i class="fas fa-bug"></i></div>
+                            <div class="tl-content">
+                                <strong>Збій / Атака (14:30)</strong>
+                                <span>Дані зашифровано або втрачено</span>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-icon recovery"><i class="fas fa-undo"></i></div>
+                            <div class="tl-content">
+                                <strong>Відновлення (15:00)</strong>
+                                <span>Повернення до стану 02:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <h2>🏗️ Чому бекап — це стратегія?</h2>
+                <div class="strategy-grid">
+                    
+                    <div class="strat-card">
+                        <div class="sc-header"><i class="fas fa-clock"></i> RPO (Recovery Point Objective)</div>
+                        <div class="sc-body">
+                            <p>Скільки даних ви готові втратити? (Годину роботи? День? Тиждень?)</p>
+                            <span>Визначає частоту бекапів.</span>
+                        </div>
+                    </div>
+
+                    <div class="strat-card">
+                        <div class="sc-header"><i class="fas fa-stopwatch"></i> RTO (Recovery Time Objective)</div>
+                        <div class="sc-body">
+                            <p>Як швидко система має запрацювати знову? (5 хвилин? 2 дні?)</p>
+                            <span>Визначає швидкість технології відновлення.</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <h2>🔒 Захист самих бекапів</h2>
+                <div class="warning-box">
+                    <div class="wb-icon"><i class="fas fa-shield-virus"></i></div>
+                    <div class="wb-content">
+                        <h3>Небезпека доступності</h3>
+                        <p>
+                            Якщо вірус-шифрувальник потрапить на ваш комп'ютер, він зашифрує і підключений зовнішній диск.
+                            <br>
+                            <strong>Правило:</strong> Бекап має бути ізольованим (відключеним або в хмарі з версійністю).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="golden-rule-box">
+                    <h3>💡 Висновок профі</h3>
+                    <p>
+                        Резервне копіювання — це не "щоб було". 
+                        Це єдиний гарантований спосіб пережити атаку Ransomware або фізичну поломку.
+                    </p>
+                </div>
+
+                <div class="bottom-nav">
+                    <a href="M2_5_T2.html" class="next-button">
+                        НАСТУПНА ТЕМА ➔
+                    </a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../sidebar.js"></script> 
+</body>
+</html>
