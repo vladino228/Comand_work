@@ -8,35 +8,32 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="Початківець_1.css">
-    <script src="Початківець_1.js"></script>
-   
+    <script src="Початківець_1.js" defer></script>
 </head>
 <body>
 
     <header class="fixed-header">
         <div class="header-container">
-            <a href="page1.html" class="logo-text">Cyberlingo</a> 
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
             <div class="header-right">
                 <nav class="top-nav">
-                    <a href="level.html">Курси</a> 
-                    <a href="team.html">Про нас</a> 
+                    <a href="../level.html">Курси</a> 
+                    <a href="../team.html">Про нас</a> 
                 </nav>
-                <a href="profile.html" class="profile-btn-header">
+                <a href="../profile.html" class="profile-btn-header">
                     <span class="icon">👤</span> ПРОФІЛЬ
                 </a>
             </div>
         </div>
     </header>
 
-
     <main>
         <div class="container">
 
             <section class="intro-banner">
-                <h1>Вітаємо у курсі "Почаківець"!</h1>
+                <h1>Вітаємо у курсі "Початківець"!</h1>
                 <p>Це ваш перший крок до безпечного цифрового життя. Ми пройдемося по основах кібергігієни — від надійних паролів до розпізнавання шахраїв. Жодної складної теорії, лише практичні навички.</p>
-                <a href="Module_1.1/Topic_1.html" class="cta-button">Розпочати перший модуль</a>
-
+                <a href="./Module_1.1/Topic_1.html" id="start-course-btn" class="cta-button">Розпочати перший модуль</a>
             </section>
 
             <section class="syllabus-section">
@@ -50,10 +47,8 @@
                             <ul class="module-content-list">
                                 <li class="topic">Чому ваш пароль "123456" — це проблема?</li>
                                 <li class="topic">Як створити пароль, який легко запам'ятати, але важко зламати.</li>
-                                <li class="topic">Що таке двофакторна автентифікація (2FA) і чому її треба увімкнути.</li>
-                                <li class="topic">Чому потрібно оновлювати телефон та комп'ютер.</li>
-                                <li class="task">Завдання: Створити один новий, надійний пароль для своєї основної пошти.</li>
-                                <li class="task">Завдання: Увімкнути 2FA (через SMS) на одному акаунті (Google).</li>
+                                <li class="topic">Що таке двофакторна автентифікація (2FA).</li>
+                                <li class="topic">Оновлення пристроїв як метод захисту.</li>
                             </ul>
                         </div>
                     </div>
@@ -62,12 +57,9 @@
                         <button class="module-header">Модуль 1.2: Як не потрапити на гачок</button>
                         <div class="module-body">
                             <ul class="module-content-list">
-                                <li class="topic">Що таке фішинг? Вчимося бачити "червоні прапорці".</li>
-                                <li class="topic">Анатомія фішингового листа (дивні адреси, помилки, терміновість).</li>
-                                <li class="topic">"Мама, я в біді" та інші СМС-шахрайства.</li>
-                                <li class="topic">Шахрайство на OLX (як розпізнати фейкову доставку).</li>
-                                <li class="task">Завдання: Пройти інтерактивний тест: "Відрізни справжній лист від підробки".</li>
-                                <li class="task">Завдання: Описати 3 ознаки шахрайства на прикладі скріншоту СМС.</li>
+                                <li class="topic">Фішинг та "червоні прапорці".</li>
+                                <li class="topic">Анатомія фішингових листів.</li>
+                                <li class="topic">СМС-шахрайство та безпека на торгових майданчиках.</li>
                             </ul>
                         </div>
                     </div>
@@ -76,12 +68,9 @@
                         <button class="module-header">Модуль 1.3: Безпечний інтернет щодня</button>
                         <div class="module-body">
                             <ul class="module-content-list">
-                                <li class="topic">Небезпека публічного Wi-Fi (в кафе, метро).</li>
-                                <li class="topic">Що означає "замочок" (HTTPS) в адресі сайту.</li>
-                                <li class="topic">Чому не варто завантажувати "зламані" програми та фільми.</li>
-                                <li class="topic">Навіщо потрібен антивірус (і чи достатньо вбудованого).</li>
-                                <li class="task">Завдання: Перевірити, чи увімкнений та оновлений антивірус на вашому ПК.</li>
-                                <li class="task">Завдання: Перевірити, чи увімкнені автоматичні оновлення системи.</li>
+                                <li class="topic">Публічний Wi-Fi та його ризики.</li>
+                                <li class="topic">Протокол HTTPS та завантаження програм.</li>
+                                <li class="topic">Роль антивірусного захисту.</li>
                             </ul>
                         </div>
                     </div>
@@ -90,12 +79,9 @@
                         <button class="module-header">Модуль 1.4: Ваші дані у соцмережах</button>
                         <div class="module-body">
                             <ul class="module-content-list">
-                                <li class="topic">Що таке "цифровий слід" і чому він важливий.</li>
-                                <li class="topic">Як налаштувати приватність у Facebook/Instagram.</li>
-                                <li class="topic">Чому не варто постити фото квитків та документів.</li>
-                                <li class="topic">"Інкогніто" в браузері — що це насправді дає (а чого НЕ дає).</li>
-                                <li class="task">Завдання: Зайти в налаштування Facebook і обмежити видимість старих дописів.</li>
-                                <li class="task">Завдання: Перевірити, які додатки мають доступ до вашого профілю.</li>
+                                <li class="topic">Цифровий слід та налаштування приватності.</li>
+                                <li class="topic">Чого не варто публікувати у мережі.</li>
+                                <li class="topic">Режим "інкогніто": міфи та реальність.</li>
                             </ul>
                         </div>
                     </div>
@@ -104,17 +90,57 @@
                         <button class="module-header">Модуль 1.5: Що робити, якщо...</button>
                         <div class="module-body">
                             <ul class="module-content-list">
-                                <li class="topic">Як не втратити всі фото? Знайомство з бекапом.</li>
-                                <li class="topic">Найпростіший бекап: копіюємо важливі файли на флешку.</li>
-                                <li class="topic">Хмарний бекап: як увімкнути синхронізацію фото з телефону.</li>
-                                <li class="topic">"Мене зламали!" — перші 3 кроки.</li>
-                                <li class="task">Завдання: Налаштувати автоматичне резервне копіювання фото з телефону.</li>
-                                <li class="task">Завдання: Вибрати 10 файлів та скопіювати їх на флешку або Google Drive.</li>
+                                <li class="topic">Основи резервного копіювання (бекап).</li>
+                                <li class="topic">Хмарна синхронізація та фізичні носії.</li>
+                                <li class="topic">Перші кроки після зламу акаунту.</li>
                             </ul>
                         </div>
                     </div>
 
-                </div>
+                    <div class="final-tasks-section">
+                        <h2 class="final-title">🏆 Закріплення навичок</h2>
+                        
+                        <div class="module-item final-task-item">
+                            <div class="module-header">Завдання 1: Симулятор "Кібердетектив"</div>
+                            <div class="module-body">
+                                <p>Аналіз 5 ситуацій на наявність шахрайства.</p>
+                                <a href="job_1.html" class="cta-button task-btn">Розпочати</a>
+                            </div>
+                        </div>
+
+                        <div class="module-item final-task-item">
+                            <div class="module-header">Завдання 2: Налаштування "Цифрової фортеці"</div>
+                            <div class="module-body">
+                                <p>Інтерактивне налаштування профілю користувача за мінімальний час.</p>
+                                <a href="job_2.html" class="cta-button task-btn">Розпочати</a>
+                            </div>
+                        </div>
+
+                        <div class="module-item final-task-item">
+                            <div class="module-header">Завдання 3: Слідчий — Аналіз журналів входу</div>
+                            <div class="module-body">
+                                <p>Пошук аномалій в IP-адресах та історії входів.</p>
+                                <a href="job_3.html" class="cta-button task-btn">Розпочати</a>
+                            </div>
+                        </div>
+
+                        <div class="module-item final-task-item">
+                            <div class="module-header">Завдання 4: Хірург посилань — Декодер URL</div>
+                            <div class="module-body">
+                                <p>Розпізнавання підроблених доменів у складних посиланнях.</p>
+                                <a href="job_4.html" class="cta-button task-btn">Розпочати</a>
+                            </div>
+                        </div>
+
+                        <div class="module-item final-task-item">
+                            <div class="module-header">Завдання 5: Майстер паролів — Брутфорс-тест</div>
+                            <div class="module-body">
+                                <p>Створення пароля зі стійкістю понад 1000 років.</p>
+                                <a href="job_5.html" class="cta-button task-btn">Розпочати</a>
+                            </div>
+                        </div>
+
+                    </div> </div> 
             </section>
         </div>
     </main>

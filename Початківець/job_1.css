@@ -1,0 +1,209 @@
+/* === БАЗОВІ НАЛАШТУВАННЯ === */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- ФІКСОВАНА ШАПКА --- */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: #1a1a2e;
+    border-bottom: 1px solid #2a2a4e;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.top-nav a {
+    margin-left: 25px;
+    font-weight: 600;
+    color: #e0e0e0;
+}
+
+.top-nav a:hover {
+    color: #00bcd4;
+}
+
+.profile-btn-header {
+    background: rgba(255,255,255,0.1);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profile-btn-header:hover {
+    background: #00bcd4;
+    color: #1a1a2e;
+    box-shadow: 0 0 15px rgba(0, 188, 212, 0.4);
+}
+
+/* --- ОСНОВНИЙ КОНТЕНТ --- */
+main {
+    padding-top: 130px;
+    min-height: 80vh;
+}
+
+.hero-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+#progress-text {
+    font-size: 18px;
+    color: #00bcd4;
+    font-weight: 600;
+}
+
+/* --- КАРТКА ГРИ --- */
+.feature-card {
+    background-color: #161625;
+    padding: 50px 30px;
+    border-radius: 20px;
+    border: 1px solid #2a2a4e;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.scenario-box {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- КНОПКИ --- */
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-danger { background-color: #ff5252; color: white; }
+.btn-success { background-color: #4caf50; color: white; }
+
+.cta-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    filter: brightness(1.1);
+}
+
+.next-btn {
+    background-color: #00bcd4;
+    color: #1a1a2e;
+    margin-top: 20px;
+}
+
+/* --- ФІДБЕК ТА РЕЗУЛЬТАТИ --- */
+.feedback-box {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    border: 1px dashed #2a2a4e;
+}
+
+#feedback-text {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+#score-display {
+    font-size: 28px;
+    margin: 30px 0;
+    color: #00bcd4;
+    font-weight: 700;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* --- ПІДВАЛ (FOOTER) --- */
+footer {
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 80px;
+    border-top: 1px solid #2a2a4e;
+}
+
+footer p {
+    margin: 0;
+    font-size: 16px;
+    color: #a0a0a0;
+}

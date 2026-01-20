@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хірург посилань | Cyberlingo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="job_4.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../level.html">Курси</a> 
+                    <a href="../team.html">Про нас</a> 
+                </nav>
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero-section">
+                <h1>✂️ Хірург посилань</h1>
+                <p>Шахраї ховають справжні адреси за знайомими брендами у піддоменах. Визначте, на який домен насправді веде це посилання.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Аналіз підозрілої адреси</h3>
+                <div class="url-display-box">
+                    <code id="generated-url">Завантаження посилання...</code>
+                </div>
+
+                <div class="investigation-zone">
+                    <p>Вкажіть справжній домен (наприклад: <b>site.com</b>):</p>
+                    <div class="input-group">
+                        <input type="text" id="domain-input" placeholder="Введіть домен тут...">
+                        <button class="cta-button" onclick="verifyDomain()">Перевірити домен</button>
+                    </div>
+                    <div id="feedback" class="feedback-msg hidden"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Cyberlingo. Всі права захищено.</p>
+        </div>
+    </footer>
+
+    <script src="job_4.js"></script>
+</body>
+</html>

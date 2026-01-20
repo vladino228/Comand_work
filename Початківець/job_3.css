@@ -1,0 +1,193 @@
+/* === БАЗОВІ НАЛАШТУВАННЯ === */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- ШАПКА --- */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: #1a1a2e;
+    border-bottom: 1px solid #2a2a4e;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.top-nav a {
+    margin-left: 25px;
+    font-weight: 600;
+}
+
+.top-nav a:hover {
+    color: #00bcd4;
+}
+
+.profile-btn-header {
+    background: rgba(255,255,255,0.1);
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255,0.2);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* --- КОНТЕНТ ЗАВДАННЯ --- */
+main {
+    padding-top: 130px;
+    min-height: 85vh;
+}
+
+.hero-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.feature-card {
+    background-color: #161625;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #2a2a4e;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Таблиця */
+.table-wrapper {
+    margin: 25px 0;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #2a2a4e;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1a1a2e;
+}
+
+th {
+    background-color: #1c2a4a;
+    color: #00bcd4;
+    padding: 15px;
+    text-align: left;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #2a2a4e;
+    font-size: 15px;
+}
+
+tr:hover {
+    background-color: rgba(0, 188, 212, 0.05);
+}
+
+/* Зона введення */
+.investigation-zone {
+    margin-top: 40px;
+    text-align: center;
+    border-top: 1px dashed #2a2a4e;
+    padding-top: 30px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input[type="text"] {
+    background: #1a1a2e;
+    border: 2px solid #2a2a4e;
+    padding: 14px 25px;
+    border-radius: 50px;
+    color: #fff;
+    outline: none;
+    width: 280px;
+    font-family: inherit;
+}
+
+input:focus {
+    border-color: #00bcd4;
+}
+
+.cta-button {
+    background-color: #00bcd4;
+    color: #1a1a2e;
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+}
+
+.feedback-msg {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.success { background: rgba(76, 175, 80, 0.1); color: #4caf50; border: 1px solid #4caf50; }
+.error { background: rgba(255, 82, 82, 0.1); color: #ff5252; border: 1px solid #ff5252; }
+.hidden { display: none; }
+
+footer {
+    text-align: center;
+    padding: 40px 0;
+    border-top: 1px solid #2a2a4e;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Симулятор Кібер-детектив | Cyberlingo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="job_1.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../level.html">Курси</a> 
+                    <a href="../team.html">Про нас</a> 
+                </nav>
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero-section">
+                <h1>🔍 Симулятор "Кібердетектив"</h1>
+                <p id="progress-text">Завантаження аналізу...</p>
+            </div>
+
+            <div id="game-card" class="feature-card">
+                <div id="scenario-content" class="scenario-box">
+                    </div>
+
+                <div id="action-buttons" class="btn-group">
+                    <button class="cta-button btn-danger" onclick="processAnswer(true)">🚩 Це шахрай</button>
+                    <button class="cta-button btn-success" onclick="processAnswer(false)">✅ Безпечно</button>
+                </div>
+
+                <div id="feedback-area" class="feedback-box hidden">
+                    <p id="feedback-text"></p>
+                    <button class="cta-button next-btn" onclick="loadNextStep()">Наступна ситуація →</button>
+                </div>
+            </div>
+
+            <div id="result-screen" class="feature-card hidden">
+                <h2>Аналіз завершено!</h2>
+                <p id="score-display"></p>
+                <button class="cta-button" onclick="location.reload()">Почати заново</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Cyberlingo. Всі права захищено.</p>
+        </div>
+    </footer>
+
+    <script src="job_1.js"></script>
+</body>
+</html>

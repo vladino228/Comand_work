@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цифрова фортеця | Cyberlingo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="job_2.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../level.html">Курси</a> 
+                    <a href="../team.html">Про нас</a> 
+                </nav>
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero-section">
+                <h1>🛡️ Налаштування "Цифрової фортеці"</h1>
+                <p>Увімкніть усі рівні захисту, поки не вичерпався час!</p>
+                <div id="timer-display">Час: <span id="seconds">20</span>с</div>
+            </div>
+
+            <div id="start-screen" class="feature-card">
+                <h3>Ви готові?</h3>
+                <p>У вас є 20 секунд, щоб зробити цей профіль неприступним.</p>
+                <button class="cta-button" onclick="startGame()">Розпочати</button>
+            </div>
+
+            <div id="profile-card" class="feature-card hidden">
+                <div class="profile-header">
+                    <div class="avatar">👤</div>
+                    <div class="user-info">
+                        <h3>Rostik_Admin</h3>
+                        <p>Рівень захисту: <span id="shield-percent">0%</span></p>
+                    </div>
+                </div>
+
+                <div class="settings-list">
+                    <div class="setting-item">
+                        <span>Складний пароль (12+ символів)</span>
+                        <label class="switch">
+                            <input type="checkbox" class="security-toggle" onchange="updateProgress()">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <span>Двофакторна автентифікація (2FA)</span>
+                        <label class="switch">
+                            <input type="checkbox" class="security-toggle" onchange="updateProgress()">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <span>Приватний режим профілю</span>
+                        <label class="switch">
+                            <input type="checkbox" class="security-toggle" onchange="updateProgress()">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <span>Шифрування повідомлень</span>
+                        <label class="switch">
+                            <input type="checkbox" class="security-toggle" onchange="updateProgress()">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <span>Вхід за біометрією</span>
+                        <label class="switch">
+                            <input type="checkbox" class="security-toggle" onchange="updateProgress()">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div id="result-screen" class="feature-card hidden">
+                <h2 id="result-title"></h2>
+                <p id="result-text"></p>
+                <button class="cta-button" onclick="location.reload()">Спробувати ще раз</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Cyberlingo. Всі права захищено.</p>
+        </div>
+    </footer>
+
+    <script src="job_2.js"></script>
+</body>
+</html>

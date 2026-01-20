@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аналіз журналів | Cyberlingo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="job_3.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../level.html">Курси</a> 
+                    <a href="../team.html">Про нас</a> 
+                </nav>
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero-section">
+                <h1>🔎 Слідчий</h1>
+                <p>Проаналізуйте журнал активності Rostik_Admin. Знайдіть IP-адресу, яка належить хакеру.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Історія останніх входів</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Час</th>
+                                <th>Локація</th>
+                                <th>Пристрій</th>
+                                <th>IP-адреса</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>14:05</td>
+                                <td>Київ, UA</td>
+                                <td>iPhone 13</td>
+                                <td>192.168.1.15</td>
+                            </tr>
+                            <tr>
+                                <td>14:30</td>
+                                <td>Львів, UA</td>
+                                <td>Windows PC (Chrome)</td>
+                                <td>176.104.22.5</td>
+                            </tr>
+                            <tr class="log-row">
+                                <td>14:40</td>
+                                <td>Сінгапур, SG</td>
+                                <td>Linux (Firefox)</td>
+                                <td>95.161.225.4</td>
+                            </tr>
+                            <tr>
+                                <td>15:20</td>
+                                <td>Київ, UA</td>
+                                <td>iPhone 13</td>
+                                <td>192.168.1.15</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="investigation-zone">
+                    <p>Введіть IP-адресу підозрілого входу:</p>
+                    <div class="input-group">
+                        <input type="text" id="ip-input" placeholder="Наприклад: 1.1.1.1">
+                        <button class="cta-button" onclick="verifyInvestigation()">Блокувати IP</button>
+                    </div>
+                    <div id="feedback" class="feedback-msg hidden"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Cyberlingo. Всі права захищено.</p>
+        </div>
+    </footer>
+
+    <script src="job_3.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+/* === БАЗОВІ НАЛАШТУВАННЯ (Cyberlingo Style) === */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- ШАПКА --- */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: #1a1a2e;
+    border-bottom: 1px solid #2a2a4e;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.top-nav a {
+    margin-left: 25px;
+    font-weight: 600;
+    color: #e0e0e0;
+}
+
+.top-nav a:hover {
+    color: #00bcd4;
+}
+
+.profile-btn-header {
+    background: rgba(255,255,255,0.1);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* --- ОСНОВНИЙ КОНТЕНТ --- */
+main {
+    padding-top: 130px;
+    min-height: 85vh;
+}
+
+.hero-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    color: #ffffff;
+}
+
+.feature-card {
+    background-color: #161625;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #2a2a4e;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.url-display-box {
+    background: #000;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px 0;
+    text-align: center;
+    border: 1px solid #ff5252; /* Червона рамка для небезпеки */
+}
+
+#generated-url {
+    color: #ff5252;
+    font-size: 18px;
+    word-break: break-all;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Зона введення */
+.investigation-zone {
+    margin-top: 30px;
+    text-align: center;
+    border-top: 1px dashed #2a2a4e;
+    padding-top: 30px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input[type="text"] {
+    background: #1a1a2e;
+    border: 2px solid #2a2a4e;
+    padding: 14px 25px;
+    border-radius: 50px;
+    color: #fff;
+    outline: none;
+    width: 320px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+input:focus {
+    border-color: #00bcd4;
+}
+
+.cta-button {
+    background-color: #00bcd4;
+    color: #1a1a2e;
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 188, 212, 0.3);
+}
+
+.feedback-msg {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+}
+
+.success { background: rgba(76, 175, 80, 0.1); color: #81c784; border: 1px solid #4caf50; }
+.error { background: rgba(255, 82, 82, 0.1); color: #ff8a80; border: 1px solid #ff5252; }
+.hidden { display: none; }
+
+footer {
+    text-align: center;
+    padding: 40px 0;
+    border-top: 1px solid #2a2a4e;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Майстер паролів | Cyberlingo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="job_5.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-container">
+            <a href="../page1.html" class="logo-text">Cyberlingo</a> 
+            <div class="header-right">
+                <nav class="top-nav">
+                    <a href="../level.html">Курси</a> 
+                    <a href="../team.html">Про нас</a> 
+                </nav>
+                <a href="../profile.html" class="profile-btn-header">
+                    <span class="icon">👤</span> ПРОФІЛЬ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero-section">
+                <h1>🏗️ Завдання 5: Майстер паролів</h1>
+                <p>Ваша мета: створити пароль, стійкість якого до перебору (брутфорсу) перевищує <b>1000 років</b>.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="vault-status" id="vault-status">🔒 СЕЙФ ЗАБЛОКОВАНО</div>
+                
+                <div class="password-tester">
+                    <input type="text" id="pass-input" placeholder="Введіть ваш надскладний пароль..." oninput="checkStrength()">
+                    
+                    <div class="strength-meter">
+                        <div id="strength-bar"></div>
+                    </div>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span>Час на злам:</span>
+                            <strong id="time-val">0 сек</strong>
+                        </div>
+                        <div class="stat-item">
+                            <span>Складність:</span>
+                            <strong id="complexity-val">Низька</strong>
+                        </div>
+                    </div>
+
+                    <div id="tips-box" class="tips-box">
+                        Підказка: використовуйте великі літери, цифри та спецсимволи (!@#$)
+                    </div>
+                </div>
+
+                <button id="finish-btn" class="cta-button hidden" onclick="completeCourse()">💾 Зберегти у сейф та завершити курс</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Cyberlingo. Всі права захищено.</p>
+        </div>
+    </footer>
+
+    <script src="job_5.js"></script>
+</body>
+</html>
