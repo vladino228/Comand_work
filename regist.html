@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberlingo — Реєстрація</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Основні кольори з вашого скріншоту */
+        :root {
+            --dark-bg: #0b0c1a;      /* Глибокий темний фон */
+            --card-bg: #15172b;      /* Колір картки форми */
+            --accent-cyan: #00f2ea;  /* Яскравий бірюзовий (неоновий) */
+            --input-border: #2d2f45;
+            --text-main: #ffffff;
+            --text-secondary: #94a3b8;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--dark-bg);
+            /* Радіальний градієнт для ефекту глибини */
+            background-image: radial-gradient(circle at 50% -20%, #1e293b 0%, #0b0c1a 80%);
+            color: var(--text-main);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .form-container {
+            background-color: var(--card-bg);
+            width: 100%;
+            max-width: 420px;
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+        }
+
+        /* Стиль логотипу як у хедері */
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: #fff;
+            display: block;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        p.subtitle {
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 14px 16px;
+            background-color: #1d1f3e;
+            border: 2px solid var(--input-border);
+            border-radius: 12px;
+            color: #fff;
+            font-size: 15px;
+            box-sizing: border-box;
+            transition: all 0.3s ease;
+        }
+
+        .input-group input:focus {
+            outline: none;
+            border-color: var(--accent-cyan);
+            background-color: #25284b;
+            box-shadow: 0 0 15px rgba(0, 242, 234, 0.1);
+        }
+
+        /* Стиль кнопки з заокругленням як на скрині */
+        .register-btn {
+            width: 100%;
+            padding: 16px;
+            background-color: var(--accent-cyan);
+            color: #0b0c1a;
+            border: none;
+            border-radius: 50px; /* Повністю закруглена */
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 242, 234, 0.3);
+        }
+
+        .register-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 242, 234, 0.5);
+            filter: brightness(1.1);
+        }
+
+        .register-btn:active {
+            transform: translateY(0);
+        }
+
+        /* Плейсхолдери */
+        ::placeholder {
+            color: #4b5563;
+        }
+
+        /* Адаптивність для мобільних */
+        @media (max-width: 480px) {
+            .form-container {
+                padding: 25px;
+                margin: 15px;
+                border-radius: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="logo">Cyberlingo</div>
+        
+        <h2>Реєстрація</h2>
+        <p class="subtitle">Створіть свій щит у цифровому світі</p>
+
+        <form action="#" method="post">
+            <div class="input-group">
+                <label for="last-name">Прізвище</label>
+                <input type="text" id="last-name" name="last-name" required placeholder="Введіть прізвище">
+            </div>
+
+            <div class="input-group">
+                <label for="first-name">Ім'я</label>
+                <input type="text" id="first-name" name="first-name" required placeholder="Введіть ім'я">
+            </div>
+
+            <div class="input-group">
+                <label for="age">Вік</label>
+                <input type="number" id="age" name="age" min="1" max="120" required placeholder="Ваш вік">
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Номер телефону</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+380 (__) ___-__-__">
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="example@mail.com">
+            </div>
+
+            <button type="submit" class="register-btn">Зареєструватись</button>
+        </form>
+    </div>
+
+</body>
+</html>

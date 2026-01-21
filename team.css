@@ -1,4 +1,4 @@
-/* === БАЗОВІ НАЛАШТУВАННЯ (ВАШІ) === */
+/* === БАЗОВІ НАЛАШТУВАННЯ === */
 * {
     box-sizing: border-box;
 }
@@ -23,7 +23,7 @@ a {
     padding: 0 20px;
 }
 
-/* --- ШАПКА (ВАША) --- */
+/* --- ШАПКА --- */
 .fixed-header {
     position: fixed;
     top: 0;
@@ -147,6 +147,7 @@ main {
     flex: 1;
 }
 
+/* --- ВАЖЛИВО: Стилі для рамки фото --- */
 .image-wrapper {
     width: 100%;
     height: 350px;
@@ -158,7 +159,15 @@ main {
     justify-content: center;
     color: #00bcd4;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-    overflow: hidden;
+    overflow: hidden; /* Обрізає все, що виходить за межі рамки */
+}
+
+/* --- ВАЖЛИВО: Стилі для самого фото всередині рамки --- */
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Заповнює весь блок, обрізаючи зайве по периметру */
+    display: block;
 }
 
 /* --- КАРТКИ (FEATURES) --- */
